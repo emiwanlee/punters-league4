@@ -500,7 +500,6 @@ const leaguesData = {
       { "rank": 18, "team": "St. Pauli", "MP": 34, "MW": 6, "MD": 8, "ML": 20, "GF": 29, "GA": 60, "logo": "germany/stpauli.png" }
     ],
     "fixtures": [
-      { "home": "VfB Stuttgart", "away": "Eintracht Frankfurt", "date": "2026-11-28" },
       { "home": "Freiburg", "away": "RB Leipzig", "date": "2026-11-29" },
       { "home": "Hoffenheim", "away": "Augsburg", "date": "2026-11-29" },
       { "home": "Dortmund", "away": "Leverkusen", "date": "2026-11-29" },
