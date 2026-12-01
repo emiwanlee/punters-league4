@@ -357,7 +357,6 @@ const leaguesData = {
       { "rank": 20, "team": "Wolves", "MP": 38, "MW": 3, "MD": 11, "ML": 24, "GF": 27, "GA": 68, "logo": "england/wolves.png" }
     ],
     "fixtures": [
-      { "home": "Coventry", "away": "Ipswich Town", "date": "2026-12-01" },
       { "home": "Man City", "away": "Leeds", "date": "2026-12-02" },
       { "home": "Hull", "away": "Nottm Forest", "date": "2026-12-02" },
       { "home": "Liverpool", "away": "Sunderland", "date": "2026-12-02" },
@@ -846,7 +845,6 @@ const leaguesData = {
       { "rank": 14, "team": "Paralimni", "MP": 26, "MW": 0, "MD": 1, "ML": 25, "GF": 5, "GA": 67, "logo": "cyprus/paralimni.png" }
     ],
     "fixtures": [
-      { "home": "AEK", "away": "AEL", "date": "2026-12-01" },
       { "home": "Karmiotissa", "away": "APOEL", "date": "2026-12-02" },
       { "home": "Olympiakos", "away": "Anorthosis", "date": "2026-12-02" },
       { "home": "Apollon", "away": "Omonia Aradippou", "date": "2026-12-02" },
@@ -983,18 +981,6 @@ const leaguesData = {
       { "rank": 24, "team": "Doncaster", "MP": 46, "MW": 8, "MD": 12, "ML": 26, "GF": 38, "GA": 73, "logo": "england/doncaster.png" }
     ],
     "fixtures": [
-      { "home": "Leyton Orient", "away": "Peterborough", "date": "2026-12-01" },
-      { "home": "Oxford Utd", "away": "Sheffield Wednesday", "date": "2026-12-01" },
-      { "home": "Cambridge United", "away": "Leicester City", "date": "2026-12-01" },
-      { "home": "Barnsley", "away": "Wycombe", "date": "2026-12-01" },
-      { "home": "Plymouth", "away": "Bromley", "date": "2026-12-01" },
-      { "home": "Huddersfield", "away": "Stevenage", "date": "2026-12-01" },
-      { "home": "Mansfield Town", "away": "Stockport", "date": "2026-12-01" },
-      { "home": "Blackpool", "away": "Luton Town", "date": "2026-12-01" },
-      { "home": "Bradford City", "away": "MK Dons", "date": "2026-12-01" },
-      { "home": "Burton", "away": "Wigan Athletic", "date": "2026-12-01" },
-      { "home": "Notts County", "away": "AFC Wimbledon", "date": "2026-12-01" },
-      { "home": "Reading", "away": "Doncaster", "date": "2026-12-01" },
       { "home": "Leicester City", "away": "Sheffield Wednesday", "date": "2026-12-10" },
       { "home": "Burton", "away": "Reading", "date": "2026-12-12" },
       { "home": "Stevenage", "away": "Stockport", "date": "2026-12-12" },
@@ -1050,17 +1036,6 @@ const leaguesData = {
       { "rank": 24, "team": "Rotherham", "MP": 46, "MW": 7, "MD": 13, "ML": 26, "GF": 34, "GA": 68, "logo": "england/rotherham.png" }
     ],
     "fixtures": [
-      { "home": "Crawley Town", "away": "Port Vale", "date": "2026-12-01" },
-      { "home": "Cheltenham", "away": "Rochdale", "date": "2026-12-01" },
-      { "home": "York City", "away": "Shrewsbury", "date": "2026-12-01" },
-      { "home": "Barnet", "away": "Rotherham", "date": "2026-12-01" },
-      { "home": "Chesterfield", "away": "Exeter City", "date": "2026-12-01" },
-      { "home": "Accrington Stanley", "away": "Crewe", "date": "2026-12-01" },
-      { "home": "Newport County", "away": "Walsall", "date": "2026-12-01" },
-      { "home": "Grimsby", "away": "Colchester", "date": "2026-12-01" },
-      { "home": "Northampton Town", "away": "Fleetwood", "date": "2026-12-01" },
-      { "home": "Oldham Athletic", "away": "Bristol Rovers", "date": "2026-12-01" },
-      { "home": "Gillingham", "away": "Swindon Town", "date": "2026-12-01" },
       { "home": "Walsall", "away": "Crawley Town", "date": "2026-12-05" },
       { "home": "Tranmere", "away": "Salford City", "date": "2026-12-05" },
       { "home": "Chesterfield", "away": "Grimsby", "date": "2026-12-12" },
@@ -1870,8 +1845,6 @@ const leaguesData = {
       { "rank": 16, "team": "Gualberto Villarroel San José", "MP": 19, "MW": 2, "MD": 8, "ML": 9, "GF": 19, "GA": 33, "logo": "bolivia/gualbertovillarroel.png" }
     ],
     "fixtures": [
-      { "home": "Real Oruro", "away": "Academia del Balompie Boliviano", "date": "2026-12-01" },
-      { "home": "Real Tomayapo", "away": "Guabirá", "date": "2026-12-01" },
       { "home": "Real Potosí", "away": "Universitario de Vinto", "date": "2026-12-02" },
       { "home": "Always Ready", "away": "Blooming", "date": "2026-12-02" },
       { "home": "The Strongest", "away": "Nacional Potosí", "date": "2026-12-02" },
@@ -2134,8 +2107,6 @@ const leaguesData = {
       { "rank": 10, "team": "Jahra", "MP": 18, "MW": 2, "MD": 2, "ML": 14, "GF": 11, "GA": 39, "logo": "kuwait/jahra.png" }
     ],
     "fixtures": [
-      { "home": "Al Tadhamon", "away": "Al-Arabi", "date": "2026-12-01" },
-      { "home": "Kuwait SC", "away": "Al-Salmiya", "date": "2026-12-01" },
       { "home": "Al-Nasr", "away": "Al Sulaibikhat", "date": "2026-12-04" },
       { "home": "Qadsia", "away": "Kazma", "date": "2026-12-04" },
       { "home": "Al-Shabab", "away": "Kuwait SC", "date": "2026-12-05" },
@@ -2153,7 +2124,7 @@ const leaguesData = {
       { "home": "Kuwait SC", "away": "Kazma", "date": "2026-12-18" }
     ]
   },
-
+/*
 "NBA": {
     "id": "nba",
     "logo": "usa/nba.png",
@@ -2203,7 +2174,7 @@ const leaguesData = {
   
    ]
   },
-
+*/
 };
 // ============================================================
 //  NORMALIZE ALL DATA ON LOAD
