@@ -357,14 +357,6 @@ const leaguesData = {
       { "rank": 20, "team": "Wolves", "MP": 38, "MW": 3, "MD": 11, "ML": 24, "GF": 27, "GA": 68, "logo": "england/wolves.png" }
     ],
     "fixtures": [
-      { "home": "Man City", "away": "Leeds", "date": "2026-12-02" },
-      { "home": "Hull", "away": "Nottm Forest", "date": "2026-12-02" },
-      { "home": "Liverpool", "away": "Sunderland", "date": "2026-12-02" },
-      { "home": "Chelsea", "away": "Palace", "date": "2026-12-02" },
-      { "home": "Newcastle", "away": "Man Utd", "date": "2026-12-02" },
-      { "home": "Bournemouth", "away": "Brighton", "date": "2026-12-02" },
-      { "home": "Brentford", "away": "Arsenal", "date": "2026-12-02" },
-      { "home": "Aston Villa", "away": "Everton", "date": "2026-12-02" },
       { "home": "Spurs", "away": "Fulham", "date": "2026-12-03" },
       { "home": "Chelsea", "away": "Liverpool", "date": "2026-12-05" },
       { "home": "Man Utd", "away": "Coventry", "date": "2026-12-05" },
@@ -845,9 +837,6 @@ const leaguesData = {
       { "rank": 14, "team": "Paralimni", "MP": 26, "MW": 0, "MD": 1, "ML": 25, "GF": 5, "GA": 67, "logo": "cyprus/paralimni.png" }
     ],
     "fixtures": [
-      { "home": "Karmiotissa", "away": "APOEL", "date": "2026-12-02" },
-      { "home": "Olympiakos", "away": "Anorthosis", "date": "2026-12-02" },
-      { "home": "Apollon", "away": "Omonia Aradippou", "date": "2026-12-02" },
       { "home": "Aris Limassol", "away": "Omonia 29is Maiou", "date": "2026-12-03" },
       { "home": "Omonoia", "away": "Pafos", "date": "2026-12-03" },
       { "home": "Digenis Ipsona", "away": "Nea Salamis", "date": "2026-12-03" },
@@ -1845,8 +1834,6 @@ const leaguesData = {
       { "rank": 16, "team": "Gualberto Villarroel San José", "MP": 19, "MW": 2, "MD": 8, "ML": 9, "GF": 19, "GA": 33, "logo": "bolivia/gualbertovillarroel.png" }
     ],
     "fixtures": [
-      { "home": "Real Potosí", "away": "Universitario de Vinto", "date": "2026-12-02" },
-      { "home": "Always Ready", "away": "Blooming", "date": "2026-12-02" },
       { "home": "The Strongest", "away": "Nacional Potosí", "date": "2026-12-02" },
       { "home": "Oriente Petrolero", "away": "Bolívar", "date": "2026-12-03" },
       { "home": "SA Bulo Bulo", "away": "GV San José", "date": "2026-12-03" },
@@ -1886,8 +1873,6 @@ const leaguesData = {
       { "rank": 20, "team": "Llaneros FC", "MP": 19, "MW": 2, "MD": 5, "ML": 12, "GF": 12, "GA": 32, "logo": "colombia/llaneros.png" }
     ],
     "fixtures": [
-      { "home": "Atlético Bucaramanga", "away": "Deportivo Cali", "date": "2026-12-02" },
-      { "home": "América de Cali", "away": "Millonarios", "date": "2026-12-02" },
       { "home": "Once Caldas", "away": "Independiente Medellín", "date": "2026-12-03" },
       { "home": "Atl. Nacional", "away": "Santa Fe", "date": "2026-12-03" }
     ]
