@@ -847,7 +847,6 @@ const leaguesData = {
       { "rank": 24, "team": "Lincoln City", "MP": 46, "MW": 6, "MD": 10, "ML": 30, "GF": 30, "GA": 82, "logo": "england/lincoln.png" }
     ],
     "fixtures": [
-      { "home": "Burnley", "away": "Preston", "date": "2026-12-06" },
       { "home": "Blackburn Rovers", "away": "Norwich City", "date": "2026-12-08" },
       { "home": "QPR", "away": "Wolves", "date": "2026-12-08" },
       { "home": "Wrexham", "away": "Charlton", "date": "2026-12-08" },
@@ -1027,13 +1026,7 @@ const leaguesData = {
       { "rank": 22, "team": "Celta de Vigo II", "MP": 42, "MW": 7, "MD": 13, "ML": 22, "GF": 30, "GA": 58, "logo": "spain/celtavigoii.png" }
     ],
     "fixtures": [
-      { "home": "Celta de Vigo B", "away": "Mallorca", "date": "2026-12-06" },
-      { "home": "Castellón", "away": "Almería", "date": "2026-12-06" },
-      { "home": "AD Ceuta FC", "away": "Albacete", "date": "2026-12-06" },
-      { "home": "Sporting Gijón", "away": "Granada", "date": "2026-12-06" },
-      { "home": "Girona", "away": "Valladolid", "date": "2026-12-06" },
-      { "home": "Burgos", "away": "Cádiz", "date": "2026-12-07" },
-      { "home": "Córdoba", "away": "Las Palmas", "date": "2026-12-07" },
+
       { "home": "FC Andorra", "away": "Mallorca", "date": "2026-12-09" },
       { "home": "Castellón", "away": "Eibar", "date": "2026-12-09" },
       { "home": "Granada", "away": "Tenerife", "date": "2026-12-09" },
@@ -1097,12 +1090,6 @@ const leaguesData = {
       { "rank": 14, "team": "Asteras Tripolis", "MP": 26, "MW": 3, "MD": 8, "ML": 15, "GF": 22, "GA": 41, "logo": "greece/asterastripolis.png" }
     ],
     "fixtures": [
-      { "home": "Kalamata", "away": "Levadiakos", "date": "2026-12-06" },
-      { "home": "Asteras Tripolis", "away": "Kifisia", "date": "2026-12-06" },
-      { "home": "Panathinaikos", "away": "Aris", "date": "2026-12-06" },
-      { "home": "OFI", "away": "Iraklis", "date": "2026-12-06" },
-      { "home": "PAOK", "away": "Volos", "date": "2026-12-06" },
-      { "home": "Panetolikos", "away": "Atromitos", "date": "2026-12-07" },
       { "home": "Kalamata", "away": "Panetolikos", "date": "2026-12-12" },
       { "home": "Levadiakos", "away": "Asteras Tripolis", "date": "2026-12-12" },
       { "home": "Iraklis", "away": "Aris", "date": "2026-12-12" },
@@ -1144,10 +1131,6 @@ const leaguesData = {
       { "rank": 20, "team": "FCS", "MP": 38, "MW": 6, "MD": 12, "ML": 20, "GF": 30, "GA": 55, "logo": "italy/fcs.png" }
     ],
     "fixtures": [
-      { "home": "Avellino", "away": "FCS", "date": "2026-12-06" },
-      { "home": "Cremonese", "away": "Catanzaro", "date": "2026-12-06" },
-      { "home": "Verona", "away": "Palermo", "date": "2026-12-06" },
-      { "home": "Entella", "away": "Empoli", "date": "2026-12-06" },
       { "home": "Benevento", "away": "Padova", "date": "2026-12-08" },
       { "home": "Carrarese", "away": "Pisa", "date": "2026-12-08" },
       { "home": "Vicenza", "away": "Mantova", "date": "2026-12-08" },
@@ -1201,7 +1184,6 @@ const leaguesData = {
         { rank: 18, team: "Amiens", MP: 34, MW: 6, MD: 6, ML: 22, GF: 37, GA: 65, logo: "france/amiens.png" }
     ],
     fixtures: [
-      { "home": "Rodez", "away": "Reims", "date": "2026-12-07" },
       { "home": "Nantes", "away": "Annecy", "date": "2026-12-11" },
       { "home": "AS Nancy Lorraine", "away": "Clermont", "date": "2026-12-11" },
       { "home": "Boulogne", "away": "Rodez", "date": "2026-12-11" },
@@ -1251,9 +1233,6 @@ const leaguesData = {
       { "rank": 18, "team": "Preußen Münster", "MP": 34, "MW": 6, "MD": 12, "ML": 16, "GF": 38, "GA": 61, "logo": "germany/preussenmunster.png" }
     ],
     "fixtures": [
-      { "home": "Darmstadt", "away": "Eintracht Braunschweig", "date": "2026-12-06" },
-      { "home": "Wolfsburg", "away": "Magdeburg", "date": "2026-12-06" },
-      { "home": "St. Pauli", "away": "Heidenheim", "date": "2026-12-06" },
       { "home": "Arminia", "away": "1. FCK", "date": "2026-12-11" },
       { "home": "Magdeburg", "away": "Nürnberg", "date": "2026-12-11" },
       { "home": "Eintracht Braunschweig", "away": "Karlsruher", "date": "2026-12-12" },
@@ -1306,9 +1285,6 @@ const leaguesData = {
       { "rank": 20, "team": "Jong Ajax", "MP": 38, "MW": 9, "MD": 8, "ML": 21, "GF": 50, "GA": 73, "logo": "netherlands/jongajax.png" }
     ],
     "fixtures": [
-      { "home": "FC Eindhoven", "away": "Roda", "date": "2026-12-06" },
-      { "home": "NAC", "away": "FC Volendam", "date": "2026-12-06" },
-      { "home": "Jong PSV", "away": "De Graafschap", "date": "2026-12-07" },
       { "home": "Jong FC Utrecht", "away": "RKC Waalwijk", "date": "2026-12-11" },
       { "home": "Roda", "away": "Den Bosch", "date": "2026-12-11" },
       { "home": "FC Emmen", "away": "Jong PSV", "date": "2026-12-11" },
@@ -1392,8 +1368,6 @@ const leaguesData = {
         { rank: 17, team: "Olympic Charleroi", MP: 32, MW: 3, MD: 7, ML: 22, GF: 26, GA: 68, logo: "belgium/roccharleroi.png" }
     ],
     fixtures: [
-      { "home": "Eupen", "away": "Seraing", "date": "2026-12-06" },
-      { "home": "RSCA", "away": "Dender", "date": "2026-12-06" },
       { "home": "Eupen", "away": "Jong KAA Gent", "date": "2026-12-11" },
       { "home": "Virton", "away": "RFC Liège", "date": "2026-12-11" },
       { "home": "Sporting Hasselt", "away": "RSCA", "date": "2026-12-12" },
@@ -1459,7 +1433,8 @@ const leaguesData = {
       { "rank": 30, "team": "Sporting KC", "MP": 33, "MW": 6, "MD": 5, "ML": 22, "GF": 39, "GA": 81, "logo": "usa/sportingkc.png" }
     ],
     "fixtures": [
-     
+     { "home": "New England", "away": "Charlotte", "date": "2026-12-13" },
+      { "home": "Vancouver", "away": "St. Louis", "date": "2026-12-13" }
     ]
   },
   
@@ -1608,14 +1583,7 @@ const leaguesData = {
       { "rank": 16, "team": "Unión La Calera", "MP": 25, "MW": 5, "MD": 6, "ML": 14, "GF": 23, "GA": 42, "logo": "chile/unionlacalera.png" }
     ],
     "fixtures": [
-      { "home": "Universidad de Chile", "away": "Unión La Calera", "date": "2026-12-06" },
-      { "home": "La Serena", "away": "Audax Italiano", "date": "2026-12-06" },
-      { "home": "Deportes Limache", "away": "Concepción", "date": "2026-12-06" },
-      { "home": "Cobresal", "away": "Colo-Colo", "date": "2026-12-06" },
-      { "home": "Universidad Católica", "away": "Universidad de Concepción", "date": "2026-12-06" },
-      { "home": "Palestino", "away": "Everton", "date": "2026-12-06" },
-      { "home": "Huachipato", "away": "Ñublense", "date": "2026-12-06" },
-      { "home": "O'Higgins", "away": "Coquimbo", "date": "2026-12-06" }
+
     ]
   },
 	
@@ -1647,12 +1615,6 @@ const leaguesData = {
       { "rank": 16, "team": "Manta", "MP": 30, "MW": 5, "MD": 6, "ML": 19, "GF": 17, "GA": 42, "logo": "ecuador/manta.png" }
     ],
     "fixtures": [
-      { "home": "Deportivo Cuenca", "away": "Delfín", "date": "2026-12-06" },
-      { "home": "LDU Quito", "away": "Independiente del Valle", "date": "2026-12-06" },
-      { "home": "Técnico Universitario", "away": "Orense", "date": "2026-12-06" },
-      { "home": "BSC", "away": "Macará", "date": "2026-12-06" },
-      { "home": "Aucas", "away": "U. Católica", "date": "2026-12-06" },
-      { "home": "Manta", "away": "Mushuc Runa", "date": "2026-12-06" },
       { "home": "Orense", "away": "Manta", "date": "2026-12-13" },
       { "home": "U. Católica", "away": "LDU Quito", "date": "2026-12-13" },
       { "home": "Mushuc Runa", "away": "Deportivo Cuenca", "date": "2026-12-13" },
@@ -1692,7 +1654,8 @@ const leaguesData = {
       { "rank": 18, "team": "Atlante", "MP": 17, "MW": 3, "MD": 4, "ML": 10, "GF": 15, "GA": 30, "logo": "mexico/atlante.png" }
     ],
     "fixtures": [
-
+{ "home": "Cruz Azul", "away": "Guadalajara", "date": "2026-12-11" },
+      { "home": "Guadalajara", "away": "Cruz Azul", "date": "2026-12-14" }
     ]
   },
 	
@@ -1725,8 +1688,6 @@ const leaguesData = {
       { "rank": 16, "team": "Gualberto Villarroel San José", "MP": 19, "MW": 2, "MD": 8, "ML": 9, "GF": 19, "GA": 33, "logo": "bolivia/gualbertovillarroel.png" }
     ],
     "fixtures": [
- { "home": "Always Ready", "away": "GV San José", "date": "2026-12-06" },
-      { "home": "Guabirá", "away": "Academia del Balompie Boliviano", "date": "2026-12-06" },
       { "home": "Independiente Petrolero", "away": "The Strongest", "date": "2026-12-08" },
       { "home": "Blooming", "away": "Real Potosí", "date": "2026-12-08" },
       { "home": "Nacional Potosí", "away": "SA Bulo Bulo", "date": "2026-12-08" },
@@ -1773,9 +1734,6 @@ const leaguesData = {
       { "rank": 20, "team": "Llaneros FC", "MP": 19, "MW": 2, "MD": 5, "ML": 12, "GF": 12, "GA": 32, "logo": "colombia/llaneros.png" }
     ],
     "fixtures": [
-      { "home": "Atlético Bucaramanga", "away": "Millonarios", "date": "2026-12-06" },
-      { "home": "Once Caldas", "away": "Santa Fe", "date": "2026-12-06" },
-      { "home": "Independiente Medellín", "away": "Atl. Nacional", "date": "2026-12-07" },
       { "home": "América de Cali", "away": "Atlético Bucaramanga", "date": "2026-12-08" },
       { "home": "Millonarios", "away": "Deportivo Cali", "date": "2026-12-08" },
       { "home": "Santa Fe", "away": "Independiente Medellín", "date": "2026-12-10" },
@@ -1836,7 +1794,6 @@ const leaguesData = {
       { "rank": 12, "team": "Western Sydney Wanderers FC", "MP": 26, "MW": 5, "MD": 6, "ML": 15, "GF": 27, "GA": 43, "logo": "australia/wsw.png" }
     ],
     "fixtures": [
-      { "home": "Sydney FC", "away": "Melbourne Victory", "date": "2026-12-06" },
       { "home": "Adelaide United", "away": "Macarthur", "date": "2026-12-11" },
       { "home": "Perth Glory", "away": "Melbourne City FC", "date": "2026-12-11" },
       { "home": "Auckland FC", "away": "Sydney FC", "date": "2026-12-11" },
@@ -1868,11 +1825,7 @@ const leaguesData = {
       { "rank": 11, "team": "Auckland FC 2", "MP": 6, "MW": 0, "MD": 1, "ML": 5, "GF": 8, "GA": 19, "logo": "newzealand/aucklandfc2.png" }
     ],
     "fixtures": [
-      { "home": "Auckland City", "away": "Ferrymead Bays", "date": "2026-12-06" },
-      { "home": "Auckland United", "away": "Birkenhead", "date": "2026-12-06" },
-      { "home": "Eastern Suburbs", "away": "Auckland FC 2", "date": "2026-12-06" },
-      { "home": "Miramar", "away": "Wellington Phoenix 2", "date": "2026-12-06" },
-      { "home": "Wellington Olympic", "away": "Napier City", "date": "2026-12-06" }
+
     ]
   },
 
@@ -1908,10 +1861,6 @@ const leaguesData = {
       { "rank": 20, "team": "Avispa Fukuoka", "MP": 18, "MW": 3, "MD": 8, "ML": 7, "GF": 17, "GA": 27, "logo": "japan/avispa.png" }
     ],
     "fixtures": [
-      { "home": "Sanfrecce", "away": "Vissel Kobe", "date": "2026-12-06" },
-      { "home": "Gamba Osaka", "away": "Yokohama FM", "date": "2026-12-06" },
-      { "home": "Kashiwa Reysol", "away": "Avispa Fukuoka", "date": "2026-12-06" },
-      { "home": "Machida Zelvia", "away": "Okayama", "date": "2026-12-06" },
       { "home": "Shimizu", "away": "Vissel Kobe", "date": "2026-12-12" },
       { "home": "Cerezo Osaka", "away": "Machida Zelvia", "date": "2026-12-12" },
       { "home": "Gamba Osaka", "away": "Tokyo Verdy", "date": "2026-12-12" },
@@ -1990,8 +1939,6 @@ const leaguesData = {
       { "rank": 10, "team": "Jahra", "MP": 18, "MW": 2, "MD": 2, "ML": 14, "GF": 11, "GA": 39, "logo": "kuwait/jahra.png" }
     ],
     "fixtures": [
-      { "home": "Jahra", "away": "Al Tadhamon", "date": "2026-12-06" },
-      { "home": "Al-Fahaheel", "away": "Al-Salmiya", "date": "2026-12-06" },
       { "home": "Al-Shabab", "away": "Al-Arabi", "date": "2026-12-12" },
       { "home": "Al-Salmiya", "away": "Qadsia", "date": "2026-12-12" },
       { "home": "Al Sulaibikhat", "away": "Al Tadhamon", "date": "2026-12-13" },
