@@ -819,10 +819,6 @@ const leaguesData = {
       { "rank": 24, "team": "Lincoln City", "MP": 46, "MW": 6, "MD": 10, "ML": 30, "GF": 30, "GA": 82, "logo": "england/lincoln.png" }
     ],
     "fixtures": [
-      { "home": "Preston", "away": "Portsmouth", "date": "2026-12-09" },
-      { "home": "Derby County", "away": "Bristol City", "date": "2026-12-09" },
-      { "home": "Lincoln City", "away": "Stoke City", "date": "2026-12-09" },
-      { "home": "Southampton", "away": "Burnley", "date": "2026-12-09" },
       { "home": "Bolton", "away": "Wrexham", "date": "2026-12-11" },
       { "home": "Stoke City", "away": "West Brom", "date": "2026-12-12" },
       { "home": "QPR", "away": "Watford", "date": "2026-12-12" },
@@ -990,10 +986,6 @@ const leaguesData = {
       { "rank": 22, "team": "Celta de Vigo II", "MP": 42, "MW": 7, "MD": 13, "ML": 22, "GF": 30, "GA": 58, "logo": "spain/celtavigoii.png" }
     ],
     "fixtures": [
-
-      { "home": "FC Andorra", "away": "Mallorca", "date": "2026-12-09" },
-      { "home": "Castellón", "away": "Eibar", "date": "2026-12-09" },
-      { "home": "Granada", "away": "Tenerife", "date": "2026-12-09" },
       { "home": "Almería", "away": "Albacete", "date": "2026-12-11" },
       { "home": "Leganes", "away": "AD Ceuta FC", "date": "2026-12-12" },
       { "home": "Cádiz", "away": "Sabadell", "date": "2026-12-12" },
@@ -1095,11 +1087,6 @@ const leaguesData = {
       { "rank": 20, "team": "FCS", "MP": 38, "MW": 6, "MD": 12, "ML": 20, "GF": 30, "GA": 55, "logo": "italy/fcs.png" }
     ],
     "fixtures": [
-      { "home": "Verona", "away": "Avellino", "date": "2026-12-09" },
-      { "home": "Arezzo", "away": "Cesena", "date": "2026-12-09" },
-      { "home": "Empoli", "away": "FCS", "date": "2026-12-09" },
-      { "home": "Catanzaro", "away": "Entella", "date": "2026-12-09" },
-      { "home": "Palermo", "away": "Cremonese", "date": "2026-12-09" },
       { "home": "Juve Stabia", "away": "Padova", "date": "2026-12-12" },
       { "home": "Pisa", "away": "Ascoli", "date": "2026-12-12" },
       { "home": "Mantova", "away": "Benevento", "date": "2026-12-12" },
