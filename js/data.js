@@ -538,7 +538,7 @@ const leaguesData = {
       { "rank": 17, "team": "Nantes", "MP": 34, "MW": 5, "MD": 9, "ML": 20, "GF": 29, "GA": 52, "logo": "france/nantes.png" },
       { "rank": 18, "team": "Metz", "MP": 34, "MW": 3, "MD": 8, "ML": 23, "GF": 32, "GA": 76, "logo": "france/metz.png" }
     ],
-    "fixtures"[
+    "fixtures":[
       { "home": "PSG", "away": "Paris FC", "date": "2026-12-12" },
       { "home": "Le Havre", "away": "Le Mans", "date": "2026-12-12" },
       { "home": "Brest", "away": "Troyes", "date": "2026-12-12" },
