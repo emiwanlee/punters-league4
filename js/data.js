@@ -450,9 +450,6 @@ const leaguesData = {
       { "rank": 18, "team": "St. Pauli", "MP": 34, "MW": 6, "MD": 8, "ML": 20, "GF": 29, "GA": 60, "logo": "germany/stpauli.png" }
     ],
     "fixtures": [
-{ "home": "Mainz", "away": "Freiburg", "date": "2026-12-13" },
-      { "home": "Hoffenheim", "away": "Bayern", "date": "2026-12-13" },
-      { "home": "Werder", "away": "Leverkusen", "date": "2026-12-13" },
       { "home": "Bayern", "away": "Werder", "date": "2026-12-18" },
       { "home": "Leverkusen", "away": "Eintracht Frankfurt", "date": "2026-12-19" },
       { "home": "Mainz", "away": "Köln", "date": "2026-12-19" },
@@ -524,11 +521,59 @@ const leaguesData = {
       { "rank": 20, "team": "Pisa", "MP": 38, "MW": 2, "MD": 12, "ML": 24, "GF": 26, "GA": 71, "logo": "italy/pisa.png" }
     ],
     "fixtures": [
-      { "home": "Lazio", "away": "Roma", "date": "2026-12-13" },
-      { "home": "Inter", "away": "Torino", "date": "2026-12-13" },
-      { "home": "Parma", "away": "Fiorentina", "date": "2026-12-13" },
-      { "home": "Napoli", "away": "Milan", "date": "2026-12-13" }
 
+{ "home": "Atalanta", "away": "Genoa", "date": "2026-12-14" },
+      { "home": "Juventus", "away": "Monza", "date": "2026-12-14" },
+      { "home": "Frosinone", "away": "Lazio", "date": "2026-12-18" },
+      { "home": "Lecce", "away": "Inter", "date": "2026-12-18" },
+      { "home": "Sassuolo", "away": "Parma", "date": "2026-12-19" },
+      { "home": "Milan", "away": "Como", "date": "2026-12-19" },
+      { "home": "Roma", "away": "Juventus", "date": "2026-12-19" },
+      { "home": "Fiorentina", "away": "Bologna", "date": "2026-12-20" },
+      { "home": "Venezia", "away": "Monza", "date": "2026-12-20" },
+      { "home": "Torino", "away": "Cagliari", "date": "2026-12-20" },
+      { "home": "Genoa", "away": "Udinese", "date": "2026-12-20" },
+      { "home": "Atalanta", "away": "Napoli", "date": "2026-12-20" },
+      { "home": "Cagliari", "away": "Genoa", "date": "2027-01-02" },
+      { "home": "Torino", "away": "Venezia", "date": "2027-01-02" },
+      { "home": "Fiorentina", "away": "Lazio", "date": "2027-01-02" },
+      { "home": "Roma", "away": "Frosinone", "date": "2027-01-02" },
+      { "home": "Monza", "away": "Milan", "date": "2027-01-02" },
+      { "home": "Inter", "away": "Sassuolo", "date": "2027-01-03" },
+      { "home": "Como", "away": "Lecce", "date": "2027-01-03" },
+      { "home": "Udinese", "away": "Atalanta", "date": "2027-01-03" },
+      { "home": "Parma", "away": "Napoli", "date": "2027-01-03" },
+      { "home": "Bologna", "away": "Juventus", "date": "2027-01-03" },
+      { "home": "Genoa", "away": "Monza", "date": "2027-01-05" },
+      { "home": "Venezia", "away": "Roma", "date": "2027-01-05" },
+      { "home": "Milan", "away": "Fiorentina", "date": "2027-01-05" },
+      { "home": "Juventus", "away": "Torino", "date": "2027-01-06" },
+      { "home": "Frosinone", "away": "Bologna", "date": "2027-01-06" },
+      { "home": "Lecce", "away": "Parma", "date": "2027-01-06" },
+      { "home": "Atalanta", "away": "Como", "date": "2027-01-06" },
+      { "home": "Lazio", "away": "Inter", "date": "2027-01-06" },
+      { "home": "Sassuolo", "away": "Udinese", "date": "2027-01-07" },
+      { "home": "Napoli", "away": "Cagliari", "date": "2027-01-07" },
+      { "home": "Monza", "away": "Frosinone", "date": "2027-01-09" },
+      { "home": "Roma", "away": "Milan", "date": "2027-01-09" },
+      { "home": "Bologna", "away": "Genoa", "date": "2027-01-09" },
+      { "home": "Como", "away": "Lazio", "date": "2027-01-10" },
+      { "home": "Parma", "away": "Venezia", "date": "2027-01-10" },
+      { "home": "Fiorentina", "away": "Lecce", "date": "2027-01-10" },
+      { "home": "Torino", "away": "Atalanta", "date": "2027-01-10" },
+      { "home": "Inter", "away": "Juventus", "date": "2027-01-10" },
+      { "home": "Cagliari", "away": "Sassuolo", "date": "2027-01-11" },
+      { "home": "Udinese", "away": "Napoli", "date": "2027-01-11" },
+      { "home": "Lecce", "away": "Udinese", "date": "2027-01-17" },
+      { "home": "Juventus", "away": "Genoa", "date": "2027-01-17" },
+      { "home": "Milan", "away": "Torino", "date": "2027-01-17" },
+      { "home": "Parma", "away": "Inter", "date": "2027-01-17" },
+      { "home": "Napoli", "away": "Fiorentina", "date": "2027-01-17" },
+      { "home": "Cagliari", "away": "Como", "date": "2027-01-17" },
+      { "home": "Lazio", "away": "Bologna", "date": "2027-01-17" },
+      { "home": "Atalanta", "away": "Roma", "date": "2027-01-17" },
+      { "home": "Venezia", "away": "Frosinone", "date": "2027-01-17" },
+      { "home": "Sassuolo", "away": "Monza", "date": "2027-01-17" }
     ]
   },
 
@@ -562,10 +607,43 @@ const leaguesData = {
       { "rank": 18, "team": "Metz", "MP": 34, "MW": 3, "MD": 8, "ML": 23, "GF": 32, "GA": 76, "logo": "france/metz.png" }
     ],
     "fixtures":[
-      { "home": "Lorient", "away": "LOSC", "date": "2026-12-13" },
-      { "home": "Rennes", "away": "Monaco", "date": "2026-12-13" },
-      { "home": "OL", "away": "Marseille", "date": "2026-12-13" }
-    ]
+    { "home": "Brest", "away": "Marseille", "date": "2027-01-02" },
+      { "home": "Troyes", "away": "Rennes", "date": "2027-01-02" },
+      { "home": "Lorient", "away": "Auxerre", "date": "2027-01-02" },
+      { "home": "Toulouse", "away": "Angers", "date": "2027-01-02" },
+      { "home": "Monaco", "away": "Nice", "date": "2027-01-02" },
+      { "home": "Le Mans", "away": "OL", "date": "2027-01-03" },
+      { "home": "Paris FC", "away": "Le Havre", "date": "2027-01-03" },
+      { "home": "LOSC", "away": "Strasbourg", "date": "2027-01-03" },
+      { "home": "Lens", "away": "PSG", "date": "2027-01-03" },
+      { "home": "Marseille", "away": "LOSC", "date": "2027-01-15" },
+      { "home": "Angers", "away": "PSG", "date": "2027-01-16" },
+      { "home": "Auxerre", "away": "Troyes", "date": "2027-01-16" },
+      { "home": "Strasbourg", "away": "Le Mans", "date": "2027-01-16" },
+      { "home": "Rennes", "away": "Lens", "date": "2027-01-16" },
+      { "home": "Nice", "away": "Le Havre", "date": "2027-01-16" },
+      { "home": "Paris FC", "away": "Toulouse", "date": "2027-01-17" },
+      { "home": "Monaco", "away": "Brest", "date": "2027-01-17" },
+      { "home": "OL", "away": "Lorient", "date": "2027-01-17" },
+      { "home": "Troyes", "away": "Monaco", "date": "2027-01-22" },
+      { "home": "LOSC", "away": "Paris FC", "date": "2027-01-23" },
+      { "home": "PSG", "away": "Auxerre", "date": "2027-01-23" },
+      { "home": "Toulouse", "away": "Nice", "date": "2027-01-23" },
+      { "home": "Le Mans", "away": "Angers", "date": "2027-01-23" },
+      { "home": "Lens", "away": "Brest", "date": "2027-01-23" },
+      { "home": "Le Havre", "away": "Rennes", "date": "2027-01-24" },
+      { "home": "Lorient", "away": "Marseille", "date": "2027-01-24" },
+      { "home": "Strasbourg", "away": "OL", "date": "2027-01-24" },
+      { "home": "Brest", "away": "Strasbourg", "date": "2027-01-29" },
+      { "home": "Monaco", "away": "PSG", "date": "2027-01-30" },
+      { "home": "Toulouse", "away": "Lens", "date": "2027-01-30" },
+      { "home": "Le Mans", "away": "Nice", "date": "2027-01-30" },
+      { "home": "Angers", "away": "Le Havre", "date": "2027-01-30" },
+      { "home": "Paris FC", "away": "Auxerre", "date": "2027-01-30" },
+      { "home": "Rennes", "away": "Lorient", "date": "2027-01-31" },
+      { "home": "Marseille", "away": "Troyes", "date": "2027-01-31" },
+      { "home": "OL", "away": "LOSC", "date": "2027-01-31" }
+	  ]
   },
   
 
@@ -600,11 +678,51 @@ const leaguesData = {
       { "rank": 18, "team": "Heracles", "MP": 34, "MW": 5, "MD": 4, "ML": 25, "GF": 35, "GA": 85, "logo": "netherlands/heracles.png" }
     ],
     "fixtures": [
-      { "home": "PSV", "away": "Telstar", "date": "2026-12-13" },
-      { "home": "Willem II", "away": "Den Haag", "date": "2026-12-13" },
-      { "home": "Groningen", "away": "Feyenoord", "date": "2026-12-13" },
-      { "home": "AZ Alkmaar", "away": "NEC", "date": "2026-12-13" },
-      { "home": "Ajax", "away": "Cambuur", "date": "2026-12-13" }
+      { "home": "Telstar", "away": "Willem II", "date": "2026-12-18" },
+      { "home": "Excelsior", "away": "AZ Alkmaar", "date": "2026-12-19" },
+      { "home": "Fortuna Sittard", "away": "Sparta Rotterdam", "date": "2026-12-19" },
+      { "home": "Utrecht", "away": "Heerenveen", "date": "2026-12-19" },
+      { "home": "NEC", "away": "Den Haag", "date": "2026-12-20" },
+      { "home": "Cambuur", "away": "Groningen", "date": "2026-12-20" },
+      { "home": "Feyenoord", "away": "Twente", "date": "2026-12-20" },
+      { "home": "Go Ahead Eagles", "away": "Ajax", "date": "2026-12-20" },
+      { "home": "PSV", "away": "PEC Zwolle", "date": "2026-12-20" },
+      { "home": "Twente", "away": "Fortuna Sittard", "date": "2027-01-08" },
+      { "home": "Sparta Rotterdam", "away": "Excelsior", "date": "2027-01-09" },
+      { "home": "PEC Zwolle", "away": "Utrecht", "date": "2027-01-09" },
+      { "home": "Willem II", "away": "Ajax", "date": "2027-01-09" },
+      { "home": "AZ Alkmaar", "away": "Heerenveen", "date": "2027-01-09" },
+      { "home": "NEC", "away": "Cambuur", "date": "2027-01-10" },
+      { "home": "Feyenoord", "away": "PSV", "date": "2027-01-10" },
+      { "home": "Den Haag", "away": "Telstar", "date": "2027-01-10" },
+      { "home": "Groningen", "away": "Go Ahead Eagles", "date": "2027-01-10" },
+      { "home": "Heerenveen", "away": "Sparta Rotterdam", "date": "2027-01-15" },
+      { "home": "Telstar", "away": "NEC", "date": "2027-01-16" },
+      { "home": "Excelsior", "away": "Feyenoord", "date": "2027-01-16" },
+      { "home": "Den Haag", "away": "PEC Zwolle", "date": "2027-01-16" },
+      { "home": "Fortuna Sittard", "away": "PSV", "date": "2027-01-16" },
+      { "home": "Utrecht", "away": "Twente", "date": "2027-01-17" },
+      { "home": "Go Ahead Eagles", "away": "AZ Alkmaar", "date": "2027-01-17" },
+      { "home": "Ajax", "away": "Groningen", "date": "2027-01-17" },
+      { "home": "Cambuur", "away": "Willem II", "date": "2027-01-17" },
+      { "home": "Excelsior", "away": "Fortuna Sittard", "date": "2027-01-22" },
+      { "home": "Ajax", "away": "Telstar", "date": "2027-01-23" },
+      { "home": "Feyenoord", "away": "PEC Zwolle", "date": "2027-01-23" },
+      { "home": "Twente", "away": "Heerenveen", "date": "2027-01-23" },
+      { "home": "PSV", "away": "Den Haag", "date": "2027-01-23" },
+      { "home": "Go Ahead Eagles", "away": "Cambuur", "date": "2027-01-24" },
+      { "home": "NEC", "away": "Willem II", "date": "2027-01-24" },
+      { "home": "Sparta Rotterdam", "away": "Groningen", "date": "2027-01-24" },
+      { "home": "AZ Alkmaar", "away": "Utrecht", "date": "2027-01-24" },
+      { "home": "Utrecht", "away": "Excelsior", "date": "2027-01-29" },
+      { "home": "Sparta Rotterdam", "away": "Telstar", "date": "2027-01-30" },
+      { "home": "Den Haag", "away": "Go Ahead Eagles", "date": "2027-01-30" },
+      { "home": "Willem II", "away": "PSV", "date": "2027-01-30" },
+      { "home": "PEC Zwolle", "away": "Fortuna Sittard", "date": "2027-01-30" },
+      { "home": "Heerenveen", "away": "Ajax", "date": "2027-01-31" },
+      { "home": "AZ Alkmaar", "away": "Feyenoord", "date": "2027-01-31" },
+      { "home": "Twente", "away": "Cambuur", "date": "2027-01-31" },
+      { "home": "Groningen", "away": "NEC", "date": "2027-01-31" }
     ]
   },
 
@@ -638,11 +756,6 @@ const leaguesData = {
       { "rank": 18, "team": "AVS", "MP": 34, "MW": 3, "MD": 12, "ML": 19, "GF": 27, "GA": 67, "logo": "portugal/avs.png" }
     ],
 	"fixtures":[
-      { "home": "Académico de Viseu", "away": "Arouca", "date": "2026-12-13" },
-      { "home": "Moreirense", "away": "Famalicão", "date": "2026-12-13" },
-      { "home": "Casa Pia", "away": "Nacional", "date": "2026-12-13" },
-      { "home": "Vitória SC", "away": "Alverca", "date": "2026-12-13" },
-      { "home": "Porto", "away": "Estrela Amadora", "date": "2026-12-13" },
       { "home": "Benfica", "away": "Braga", "date": "2026-12-14" },
       { "home": "Sporting", "away": "Estoril", "date": "2026-12-20" },
       { "home": "Nacional", "away": "Moreirense", "date": "2026-12-20" },
@@ -693,10 +806,6 @@ const leaguesData = {
       { "rank": 16, "team": "Dender", "MP": 30, "MW": 3, "MD": 10, "ML": 17, "GF": 24, "GA": 51, "logo": "belgium/dender.png" }
     ],
     "fixtures": [
-      { "home": "Anderlecht", "away": "Charleroi", "date": "2026-12-13" },
-      { "home": "Club Brugge", "away": "Westerlo", "date": "2026-12-13" },
-      { "home": "Mechelen", "away": "Union", "date": "2026-12-13" },
-      { "home": "Gent", "away": "STVV", "date": "2026-12-13" },
       { "home": "Antwerp", "away": "OH Leuven", "date": "2026-12-18" },
       { "home": "Beveren", "away": "Mechelen", "date": "2026-12-19" },
       { "home": "Cercle Brugge", "away": "Zulte Waregem", "date": "2026-12-19" },
@@ -774,9 +883,6 @@ const leaguesData = {
       { "rank": 14, "team": "Paralimni", "MP": 26, "MW": 0, "MD": 1, "ML": 25, "GF": 5, "GA": 67, "logo": "cyprus/paralimni.png" }
     ],
     "fixtures": [
-      { "home": "Anorthosis", "away": "AEL", "date": "2026-12-13" },
-      { "home": "Nea Salamis", "away": "Olympiakos", "date": "2026-12-13" },
-      { "home": "Apollon", "away": "Aris Limassol", "date": "2026-12-13" },
       { "home": "Pafos", "away": "Karmiotissa", "date": "2026-12-14" },
       { "home": "Omonia Aradippou", "away": "Omonoia", "date": "2026-12-15" },
       { "home": "Karmiotissa", "away": "Omonia 29is Maiou", "date": "2026-12-19" },
@@ -821,7 +927,102 @@ const leaguesData = {
       { "rank": 24, "team": "Lincoln City", "MP": 46, "MW": 6, "MD": 10, "ML": 30, "GF": 30, "GA": 82, "logo": "england/lincoln.png" }
     ],
     "fixtures": [
-      { "home": "Lincoln City", "away": "Norwich City", "date": "2026-12-13" }
+ { "home": "West Brom", "away": "Sheffield United", "date": "2026-12-18" },
+      { "home": "Swansea", "away": "Preston", "date": "2026-12-19" },
+      { "home": "Birmingham", "away": "West Ham", "date": "2026-12-19" },
+      { "home": "Bristol City", "away": "Cardiff City", "date": "2026-12-19" },
+      { "home": "Watford", "away": "Bolton", "date": "2026-12-19" },
+      { "home": "Millwall", "away": "Charlton", "date": "2026-12-19" },
+      { "home": "Middlesbrough", "away": "Portsmouth", "date": "2026-12-19" },
+      { "home": "Norwich City", "away": "Wolves", "date": "2026-12-19" },
+      { "home": "Southampton", "away": "Blackburn Rovers", "date": "2026-12-19" },
+      { "home": "Wrexham", "away": "QPR", "date": "2026-12-19" },
+      { "home": "Burnley", "away": "Stoke City", "date": "2026-12-19" },
+      { "home": "Derby County", "away": "Lincoln City", "date": "2026-12-19" },
+      { "home": "Sheffield United", "away": "Middlesbrough", "date": "2026-12-26" },
+      { "home": "Bolton", "away": "Burnley", "date": "2026-12-26" },
+      { "home": "Lincoln City", "away": "West Brom", "date": "2026-12-26" },
+      { "home": "Stoke City", "away": "Wrexham", "date": "2026-12-26" },
+      { "home": "QPR", "away": "Bristol City", "date": "2026-12-26" },
+      { "home": "Portsmouth", "away": "Watford", "date": "2026-12-26" },
+      { "home": "Wolves", "away": "Swansea", "date": "2026-12-26" },
+      { "home": "West Ham", "away": "Norwich City", "date": "2026-12-26" },
+      { "home": "Cardiff City", "away": "Millwall", "date": "2026-12-26" },
+      { "home": "Charlton", "away": "Southampton", "date": "2026-12-26" },
+      { "home": "Preston", "away": "Derby County", "date": "2026-12-26" },
+      { "home": "Blackburn Rovers", "away": "Birmingham", "date": "2026-12-26" },
+      { "home": "Wrexham", "away": "Blackburn Rovers", "date": "2026-12-29" },
+      { "home": "Millwall", "away": "Portsmouth", "date": "2026-12-29" },
+      { "home": "Burnley", "away": "Lincoln City", "date": "2026-12-29" },
+      { "home": "Norwich City", "away": "Charlton", "date": "2026-12-29" },
+      { "home": "Watford", "away": "Wolves", "date": "2026-12-29" },
+      { "home": "West Brom", "away": "Preston", "date": "2026-12-29" },
+      { "home": "Swansea", "away": "QPR", "date": "2026-12-29" },
+      { "home": "Middlesbrough", "away": "Bolton", "date": "2026-12-29" },
+      { "home": "Bristol City", "away": "Stoke City", "date": "2026-12-29" },
+      { "home": "Derby County", "away": "Sheffield United", "date": "2026-12-29" },
+      { "home": "Birmingham", "away": "Cardiff City", "date": "2026-12-29" },
+      { "home": "Southampton", "away": "West Ham", "date": "2026-12-29" },
+      { "home": "Millwall", "away": "Wolves", "date": "2027-01-01" },
+      { "home": "Norwich City", "away": "Lincoln City", "date": "2027-01-01" },
+      { "home": "Birmingham", "away": "Portsmouth", "date": "2027-01-01" },
+      { "home": "Southampton", "away": "Cardiff City", "date": "2027-01-01" },
+      { "home": "Swansea", "away": "Charlton", "date": "2027-01-01" },
+      { "home": "Wrexham", "away": "Bolton", "date": "2027-01-01" },
+      { "home": "Middlesbrough", "away": "Preston", "date": "2027-01-01" },
+      { "home": "Watford", "away": "QPR", "date": "2027-01-01" },
+      { "home": "West Brom", "away": "Stoke City", "date": "2027-01-01" },
+      { "home": "Bristol City", "away": "West Ham", "date": "2027-01-01" },
+      { "home": "Derby County", "away": "Blackburn Rovers", "date": "2027-01-01" },
+      { "home": "Burnley", "away": "Sheffield United", "date": "2027-01-01" },
+      { "home": "West Ham", "away": "Swansea", "date": "2027-01-15" },
+      { "home": "QPR", "away": "Birmingham", "date": "2027-01-16" },
+      { "home": "Wolves", "away": "Burnley", "date": "2027-01-16" },
+      { "home": "Stoke City", "away": "Derby County", "date": "2027-01-16" },
+      { "home": "Lincoln City", "away": "Millwall", "date": "2027-01-16" },
+      { "home": "Sheffield United", "away": "Bristol City", "date": "2027-01-16" },
+      { "home": "Portsmouth", "away": "Norwich City", "date": "2027-01-16" },
+      { "home": "Bolton", "away": "Southampton", "date": "2027-01-16" },
+      { "home": "Blackburn Rovers", "away": "West Brom", "date": "2027-01-16" },
+      { "home": "Preston", "away": "Wrexham", "date": "2027-01-16" },
+      { "home": "Cardiff City", "away": "Middlesbrough", "date": "2027-01-16" },
+      { "home": "Charlton", "away": "Watford", "date": "2027-01-17" },
+      { "home": "Preston", "away": "Stoke City", "date": "2027-01-22" },
+      { "home": "Birmingham", "away": "Lincoln City", "date": "2027-01-23" },
+      { "home": "QPR", "away": "Southampton", "date": "2027-01-23" },
+      { "home": "West Brom", "away": "West Ham", "date": "2027-01-23" },
+      { "home": "Blackburn Rovers", "away": "Swansea", "date": "2027-01-23" },
+      { "home": "Watford", "away": "Norwich City", "date": "2027-01-23" },
+      { "home": "Bristol City", "away": "Bolton", "date": "2027-01-23" },
+      { "home": "Derby County", "away": "Millwall", "date": "2027-01-23" },
+      { "home": "Portsmouth", "away": "Burnley", "date": "2027-01-23" },
+      { "home": "Wrexham", "away": "Sheffield United", "date": "2027-01-23" },
+      { "home": "Charlton", "away": "Middlesbrough", "date": "2027-01-23" },
+      { "home": "Cardiff City", "away": "Wolves", "date": "2027-01-24" },
+      { "home": "Southampton", "away": "West Brom", "date": "2027-01-26" },
+      { "home": "Lincoln City", "away": "Watford", "date": "2027-01-26" },
+      { "home": "Stoke City", "away": "Blackburn Rovers", "date": "2027-01-26" },
+      { "home": "Sheffield United", "away": "Preston", "date": "2027-01-26" },
+      { "home": "Millwall", "away": "Birmingham", "date": "2027-01-26" },
+      { "home": "Bolton", "away": "Charlton", "date": "2027-01-26" },
+      { "home": "Burnley", "away": "QPR", "date": "2027-01-26" },
+      { "home": "Norwich City", "away": "Derby County", "date": "2027-01-26" },
+      { "home": "West Ham", "away": "Cardiff City", "date": "2027-01-27" },
+      { "home": "Middlesbrough", "away": "Wrexham", "date": "2027-01-27" },
+      { "home": "Wolves", "away": "Bristol City", "date": "2027-01-27" },
+      { "home": "Swansea", "away": "Portsmouth", "date": "2027-01-27" },
+      { "home": "Lincoln City", "away": "QPR", "date": "2027-01-29" },
+      { "home": "Bolton", "away": "Derby County", "date": "2027-01-30" },
+      { "home": "Swansea", "away": "Birmingham", "date": "2027-01-30" },
+      { "home": "Wolves", "away": "Wrexham", "date": "2027-01-30" },
+      { "home": "Middlesbrough", "away": "Watford", "date": "2027-01-30" },
+      { "home": "Millwall", "away": "West Brom", "date": "2027-01-30" },
+      { "home": "Stoke City", "away": "Portsmouth", "date": "2027-01-30" },
+      { "home": "Burnley", "away": "Cardiff City", "date": "2027-01-30" },
+      { "home": "Southampton", "away": "Preston", "date": "2027-01-30" },
+      { "home": "Sheffield United", "away": "Charlton", "date": "2027-01-30" },
+      { "home": "West Ham", "away": "Blackburn Rovers", "date": "2027-01-30" },
+      { "home": "Norwich City", "away": "Bristol City", "date": "2027-01-31" }
     ]
   },
  // ============================================================
@@ -953,11 +1154,6 @@ const leaguesData = {
       { "rank": 22, "team": "Celta de Vigo II", "MP": 42, "MW": 7, "MD": 13, "ML": 22, "GF": 30, "GA": 58, "logo": "spain/celtavigoii.png" }
     ],
     "fixtures": [
-      { "home": "Eibar", "away": "Sporting Gijón", "date": "2026-12-13" },
-      { "home": "Granada", "away": "Girona", "date": "2026-12-13" },
-      { "home": "Córdoba", "away": "Castellón", "date": "2026-12-13" },
-      { "home": "Mallorca", "away": "Burgos", "date": "2026-12-13" },
-      { "home": "Valladolid", "away": "Tenerife", "date": "2026-12-13" },
       { "home": "Eldense", "away": "FC Andorra", "date": "2026-12-14" },
       { "home": "Albacete", "away": "Mallorca", "date": "2026-12-20" },
       { "home": "Almería", "away": "Valladolid", "date": "2026-12-20" },
@@ -1008,10 +1204,43 @@ const leaguesData = {
       { "rank": 14, "team": "Asteras Tripolis", "MP": 26, "MW": 3, "MD": 8, "ML": 15, "GF": 22, "GA": 41, "logo": "greece/asterastripolis.png" }
     ],
     "fixtures": [
-
-      { "home": "Atromitos", "away": "Olympiacos", "date": "2026-12-13" },
-      { "home": "AEK", "away": "Volos", "date": "2026-12-13" },
-      { "home": "PAOK", "away": "Panathinaikos", "date": "2026-12-13" }
+ { "home": "Atromitos", "away": "AEK", "date": "2026-12-16" },
+      { "home": "Volos", "away": "Levadiakos", "date": "2026-12-19" },
+      { "home": "Asteras Tripolis", "away": "PAOK", "date": "2026-12-19" },
+      { "home": "Kifisia", "away": "Atromitos", "date": "2026-12-19" },
+      { "home": "Olympiacos", "away": "Panetolikos", "date": "2026-12-20" },
+      { "home": "Panathinaikos", "away": "Iraklis", "date": "2026-12-20" },
+      { "home": "OFI", "away": "Kalamata", "date": "2026-12-20" },
+      { "home": "Aris", "away": "AEK", "date": "2026-12-20" },
+      { "home": "Olympiacos", "away": "AEK", "date": "2026-12-23" },
+      { "home": "Levadiakos", "away": "OFI", "date": "2027-01-09" },
+      { "home": "AEK", "away": "Atromitos", "date": "2027-01-09" },
+      { "home": "Kalamata", "away": "Olympiacos", "date": "2027-01-09" },
+      { "home": "Iraklis", "away": "Volos", "date": "2027-01-09" },
+      { "home": "Asteras Tripolis", "away": "Panathinaikos", "date": "2027-01-10" },
+      { "home": "Aris", "away": "PAOK", "date": "2027-01-10" },
+      { "home": "Panetolikos", "away": "Kifisia", "date": "2027-01-10" },
+      { "home": "Volos", "away": "Aris", "date": "2027-01-16" },
+      { "home": "Atromitos", "away": "Panetolikos", "date": "2027-01-16" },
+      { "home": "Levadiakos", "away": "Iraklis", "date": "2027-01-16" },
+      { "home": "OFI", "away": "Panathinaikos", "date": "2027-01-16" },
+      { "home": "Kifisia", "away": "Asteras Tripolis", "date": "2027-01-16" },
+      { "home": "AEK", "away": "Kalamata", "date": "2027-01-16" },
+      { "home": "PAOK", "away": "Olympiacos", "date": "2027-01-16" },
+      { "home": "Volos", "away": "OFI", "date": "2027-01-23" },
+      { "home": "Kalamata", "away": "Asteras Tripolis", "date": "2027-01-23" },
+      { "home": "Olympiacos", "away": "Levadiakos", "date": "2027-01-23" },
+      { "home": "Aris", "away": "Kifisia", "date": "2027-01-23" },
+      { "home": "Panathinaikos", "away": "Atromitos", "date": "2027-01-23" },
+      { "home": "Panetolikos", "away": "AEK", "date": "2027-01-23" },
+      { "home": "Iraklis", "away": "PAOK", "date": "2027-01-23" },
+      { "home": "Atromitos", "away": "Aris", "date": "2027-01-30" },
+      { "home": "PAOK", "away": "Panetolikos", "date": "2027-01-30" },
+      { "home": "Panathinaikos", "away": "Olympiacos", "date": "2027-01-30" },
+      { "home": "Kifisia", "away": "Volos", "date": "2027-01-30" },
+      { "home": "Iraklis", "away": "Asteras Tripolis", "date": "2027-01-30" },
+      { "home": "Levadiakos", "away": "Kalamata", "date": "2027-01-30" },
+      { "home": "OFI", "away": "AEK", "date": "2027-01-30" }
     ]
   },
   
@@ -1047,11 +1276,66 @@ const leaguesData = {
       { "rank": 20, "team": "FCS", "MP": 38, "MW": 6, "MD": 12, "ML": 20, "GF": 30, "GA": 55, "logo": "italy/fcs.png" }
     ],
     "fixtures": [
-      { "home": "Entella", "away": "Arezzo", "date": "2026-12-13" },
-      { "home": "Cremonese", "away": "Carrarese", "date": "2026-12-13" },
-      { "home": "FCS", "away": "Verona", "date": "2026-12-13" },
-      { "home": "Avellino", "away": "Empoli", "date": "2026-12-13" },
-      { "home": "Modena", "away": "Catanzaro", "date": "2026-12-13" }
+       { "home": "Verona", "away": "Cremonese", "date": "2026-12-18" },
+      { "home": "Carrarese", "away": "Avellino", "date": "2026-12-19" },
+      { "home": "Juve Stabia", "away": "Mantova", "date": "2026-12-19" },
+      { "home": "Padova", "away": "Cesena", "date": "2026-12-19" },
+      { "home": "Vicenza", "away": "FCS", "date": "2026-12-19" },
+      { "home": "Benevento", "away": "Pisa", "date": "2026-12-19" },
+      { "home": "Empoli", "away": "Sampdoria", "date": "2026-12-19" },
+      { "home": "Ascoli", "away": "Modena", "date": "2026-12-19" },
+      { "home": "Catanzaro", "away": "Arezzo", "date": "2026-12-20" },
+      { "home": "Palermo", "away": "Entella", "date": "2026-12-20" },
+      { "home": "Avellino", "away": "Juve Stabia", "date": "2026-12-26" },
+      { "home": "Modena", "away": "Palermo", "date": "2026-12-27" },
+      { "home": "FCS", "away": "Carrarese", "date": "2026-12-27" },
+      { "home": "Mantova", "away": "Padova", "date": "2026-12-27" },
+      { "home": "Entella", "away": "Benevento", "date": "2026-12-27" },
+      { "home": "Catanzaro", "away": "Empoli", "date": "2026-12-27" },
+      { "home": "Cremonese", "away": "Ascoli", "date": "2026-12-27" },
+      { "home": "Arezzo", "away": "Vicenza", "date": "2026-12-27" },
+      { "home": "Cesena", "away": "Pisa", "date": "2026-12-27" },
+      { "home": "Sampdoria", "away": "Verona", "date": "2026-12-27" },
+      { "home": "FCS", "away": "Benevento", "date": "2027-01-09" },
+      { "home": "Vicenza", "away": "Entella", "date": "2027-01-09" },
+      { "home": "Padova", "away": "Cremonese", "date": "2027-01-09" },
+      { "home": "Cesena", "away": "Modena", "date": "2027-01-09" },
+      { "home": "Juve Stabia", "away": "Sampdoria", "date": "2027-01-09" },
+      { "home": "Mantova", "away": "Carrarese", "date": "2027-01-09" },
+      { "home": "Palermo", "away": "Empoli", "date": "2027-01-09" },
+      { "home": "Arezzo", "away": "Verona", "date": "2027-01-09" },
+      { "home": "Ascoli", "away": "Catanzaro", "date": "2027-01-10" },
+      { "home": "Pisa", "away": "Avellino", "date": "2027-01-10" },
+      { "home": "Sampdoria", "away": "Mantova", "date": "2027-01-15" },
+      { "home": "Benevento", "away": "Arezzo", "date": "2027-01-16" },
+      { "home": "Empoli", "away": "Modena", "date": "2027-01-16" },
+      { "home": "Avellino", "away": "Entella", "date": "2027-01-16" },
+      { "home": "Carrarese", "away": "Padova", "date": "2027-01-16" },
+      { "home": "Ascoli", "away": "FCS", "date": "2027-01-16" },
+      { "home": "Catanzaro", "away": "Cesena", "date": "2027-01-16" },
+      { "home": "Palermo", "away": "Pisa", "date": "2027-01-16" },
+      { "home": "Verona", "away": "Juve Stabia", "date": "2027-01-17" },
+      { "home": "Cremonese", "away": "Vicenza", "date": "2027-01-17" },
+      { "home": "Cesena", "away": "Benevento", "date": "2027-01-22" },
+      { "home": "Mantova", "away": "Avellino", "date": "2027-01-23" },
+      { "home": "Padova", "away": "Catanzaro", "date": "2027-01-23" },
+      { "home": "Modena", "away": "Carrarese", "date": "2027-01-23" },
+      { "home": "FCS", "away": "Palermo", "date": "2027-01-23" },
+      { "home": "Juve Stabia", "away": "Cremonese", "date": "2027-01-23" },
+      { "home": "Pisa", "away": "Verona", "date": "2027-01-23" },
+      { "home": "Entella", "away": "Sampdoria", "date": "2027-01-23" },
+      { "home": "Vicenza", "away": "Ascoli", "date": "2027-01-24" },
+      { "home": "Arezzo", "away": "Empoli", "date": "2027-01-24" },
+      { "home": "Verona", "away": "Modena", "date": "2027-01-29" },
+      { "home": "Empoli", "away": "Mantova", "date": "2027-01-30" },
+      { "home": "Entella", "away": "FCS", "date": "2027-01-30" },
+      { "home": "Avellino", "away": "Cesena", "date": "2027-01-30" },
+      { "home": "Carrarese", "away": "Vicenza", "date": "2027-01-30" },
+      { "home": "Ascoli", "away": "Padova", "date": "2027-01-30" },
+      { "home": "Cremonese", "away": "Pisa", "date": "2027-01-30" },
+      { "home": "Palermo", "away": "Arezzo", "date": "2027-01-30" },
+      { "home": "Benevento", "away": "Sampdoria", "date": "2027-01-31" },
+      { "home": "Catanzaro", "away": "Juve Stabia", "date": "2027-01-31" }
     ]
   },
 
@@ -1126,9 +1410,6 @@ const leaguesData = {
       { "rank": 18, "team": "Preußen Münster", "MP": 34, "MW": 6, "MD": 12, "ML": 16, "GF": 38, "GA": 61, "logo": "germany/preussenmunster.png" }
     ],
     "fixtures": [
-      { "home": "Bochum", "away": "Heidenheim", "date": "2026-12-13" },
-      { "home": "Fürth", "away": "Wolfsburg", "date": "2026-12-13" },
-      { "home": "Osnabrück", "away": "St. Pauli", "date": "2026-12-13" },
       { "home": "Nürnberg", "away": "Osnabrück", "date": "2026-12-18" },
       { "home": "Energie Cottbus", "away": "Holstein Kiel", "date": "2026-12-18" },
       { "home": "St. Pauli", "away": "Hertha", "date": "2026-12-19" },
@@ -1237,10 +1518,51 @@ const leaguesData = {
         { rank: 16, team: "Dender", MP: 30, MW: 3, MD: 10, ML: 17, GF: 24, GA: 51, logo: "belgium/dender.png" }
     ],
     fixtures: [
-      { "home": "Anderlecht", "away": "Charleroi", "date": "2026-12-13" },
-      { "home": "Club Brugge", "away": "Westerlo", "date": "2026-12-13" },
-      { "home": "Mechelen", "away": "Union", "date": "2026-12-13" },
-      { "home": "Gent", "away": "STVV", "date": "2026-12-13" }
+      { "home": "Antwerp", "away": "OH Leuven", "date": "2026-12-18" },
+      { "home": "Beveren", "away": "Mechelen", "date": "2026-12-19" },
+      { "home": "Cercle Brugge", "away": "Zulte Waregem", "date": "2026-12-19" },
+      { "home": "Charleroi", "away": "Genk", "date": "2026-12-19" },
+      { "home": "Lommel", "away": "La Louvière", "date": "2026-12-19" },
+      { "home": "Standard", "away": "Anderlecht", "date": "2026-12-20" },
+      { "home": "STVV", "away": "Kortrijk", "date": "2026-12-20" },
+      { "home": "Union", "away": "Club Brugge", "date": "2026-12-20" },
+      { "home": "Westerlo", "away": "Gent", "date": "2026-12-20" },
+      { "home": "Club Brugge", "away": "Charleroi", "date": "2026-12-26" },
+      { "home": "Kortrijk", "away": "Cercle Brugge", "date": "2026-12-26" },
+      { "home": "OH Leuven", "away": "Westerlo", "date": "2026-12-26" },
+      { "home": "La Louvière", "away": "Beveren", "date": "2026-12-26" },
+      { "home": "Standard", "away": "Union", "date": "2026-12-26" },
+      { "home": "Anderlecht", "away": "STVV", "date": "2026-12-27" },
+      { "home": "Genk", "away": "Lommel", "date": "2026-12-27" },
+      { "home": "Gent", "away": "Antwerp", "date": "2026-12-27" },
+      { "home": "Mechelen", "away": "Zulte Waregem", "date": "2026-12-27" },
+      { "home": "Beveren", "away": "Club Brugge", "date": "2027-01-15" },
+      { "home": "Lommel", "away": "Anderlecht", "date": "2027-01-16" },
+      { "home": "Union", "away": "La Louvière", "date": "2027-01-16" },
+      { "home": "Antwerp", "away": "Mechelen", "date": "2027-01-16" },
+      { "home": "Westerlo", "away": "Kortrijk", "date": "2027-01-16" },
+      { "home": "STVV", "away": "Standard", "date": "2027-01-17" },
+      { "home": "Cercle Brugge", "away": "Genk", "date": "2027-01-17" },
+      { "home": "Charleroi", "away": "Gent", "date": "2027-01-17" },
+      { "home": "Zulte Waregem", "away": "OH Leuven", "date": "2027-01-17" },
+      { "home": "Mechelen", "away": "Lommel", "date": "2027-01-22" },
+      { "home": "OH Leuven", "away": "STVV", "date": "2027-01-23" },
+      { "home": "Club Brugge", "away": "La Louvière", "date": "2027-01-23" },
+      { "home": "Charleroi", "away": "Antwerp", "date": "2027-01-23" },
+      { "home": "Gent", "away": "Cercle Brugge", "date": "2027-01-23" },
+      { "home": "Standard", "away": "Westerlo", "date": "2027-01-24" },
+      { "home": "Union", "away": "Beveren", "date": "2027-01-24" },
+      { "home": "Kortrijk", "away": "Anderlecht", "date": "2027-01-24" },
+      { "home": "Genk", "away": "Zulte Waregem", "date": "2027-01-24" },
+      { "home": "Cercle Brugge", "away": "Standard", "date": "2027-01-29" },
+      { "home": "La Louvière", "away": "Charleroi", "date": "2027-01-30" },
+      { "home": "Lommel", "away": "OH Leuven", "date": "2027-01-30" },
+      { "home": "Westerlo", "away": "Genk", "date": "2027-01-30" },
+      { "home": "Beveren", "away": "Kortrijk", "date": "2027-01-30" },
+      { "home": "Antwerp", "away": "Club Brugge", "date": "2027-01-31" },
+      { "home": "Zulte Waregem", "away": "Union", "date": "2027-01-31" },
+      { "home": "Anderlecht", "away": "Gent", "date": "2027-01-31" },
+      { "home": "STVV", "away": "Mechelen", "date": "2027-01-31" }
     ]
 },
 // ============================================================
@@ -1272,8 +1594,6 @@ const leaguesData = {
         { rank: 17, team: "Olympic Charleroi", MP: 32, MW: 3, MD: 7, ML: 22, GF: 26, GA: 68, logo: "belgium/roccharleroi.png" }
     ],
     fixtures: [
-      { "home": "Dender", "away": "Lierse SK", "date": "2026-12-13" },
-      { "home": "Lokeren", "away": "Club NXT", "date": "2026-12-13" },
       { "home": "Patro Eisden", "away": "Virton", "date": "2026-12-18" },
       { "home": "RSCA", "away": "Seraing", "date": "2026-12-18" },
       { "home": "Jong KAA Gent", "away": "RFC Liège", "date": "2026-12-19" },
@@ -1290,6 +1610,7 @@ const leaguesData = {
       { "home": "Virton", "away": "RSCA", "date": "2027-01-17" }
     ]
 },
+/*
   // ============================================================
     //  USA - MLS
     // ============================================================
@@ -1340,7 +1661,7 @@ const leaguesData = {
    // ============================================================
     //  ARGENTINA
     // ============================================================
-/*
+
    "Argentine Liga Profesional": {
     "id": "argentine-primera-division",
     "logo": "argentina/primera.png",
@@ -1416,7 +1737,7 @@ const leaguesData = {
 
     ]
   },
-*/
+
     // ============================================================
     //  BRAZIL
     // ============================================================
@@ -1486,6 +1807,7 @@ const leaguesData = {
     ]
   },
 	
+	
 	// ============================================================
     //  ECUADOR LIGA PRO
     // ============================================================
@@ -1522,7 +1844,7 @@ const leaguesData = {
       { "home": "Delfín", "away": "Técnico Universitario", "date": "2026-12-13" }
     ]
   },
-
+*/
     // ============================================================
     //  MEXICO - LIGA MX
     // ============================================================
@@ -1556,6 +1878,7 @@ const leaguesData = {
       { "home": "Guadalajara", "away": "Cruz Azul", "date": "2026-12-14" }
     ]
   },
+  /*
 	
 	 // ============================================================
     //  BOLIVIAN - PRIMERA DIVISION
@@ -1626,6 +1949,7 @@ const leaguesData = {
 
     ]
   },
+  */
 	  // ============================================================
     //  WNBA
     // ============================================================
@@ -1680,11 +2004,53 @@ const leaguesData = {
       { "rank": 12, "team": "Western Sydney Wanderers FC", "MP": 26, "MW": 5, "MD": 6, "ML": 15, "GF": 27, "GA": 43, "logo": "australia/wsw.png" }
     ],
     "fixtures": [
-      { "home": "Central Coast Mariners", "away": "Brisbane Roar", "date": "2026-12-12" },
-      { "home": "Melbourne Victory", "away": "Newcastle Jets", "date": "2026-12-12" },
-      { "home": "Western Sydney Wanderers FC", "away": "Wellington Phoenix", "date": "2026-12-13" }
+     { "home": "Adelaide United", "away": "Brisbane Roar", "date": "2026-12-17" },
+      { "home": "Sydney FC", "away": "Perth Glory", "date": "2026-12-18" },
+      { "home": "Wellington Phoenix", "away": "Auckland FC", "date": "2026-12-19" },
+      { "home": "Brisbane Roar", "away": "Western Sydney Wanderers FC", "date": "2026-12-19" },
+      { "home": "Melbourne City FC", "away": "Melbourne Victory", "date": "2026-12-19" },
+      { "home": "Adelaide United", "away": "Newcastle Jets", "date": "2026-12-20" },
+      { "home": "Macarthur", "away": "Central Coast Mariners", "date": "2026-12-21" },
+      { "home": "Western Sydney Wanderers FC", "away": "Newcastle Jets", "date": "2026-12-26" },
+      { "home": "Melbourne City FC", "away": "Auckland FC", "date": "2026-12-27" },
+      { "home": "Adelaide United", "away": "Central Coast Mariners", "date": "2026-12-27" },
+      { "home": "Sydney FC", "away": "Macarthur", "date": "2026-12-28" },
+      { "home": "Melbourne Victory", "away": "Wellington Phoenix", "date": "2026-12-29" },
+      { "home": "Brisbane Roar", "away": "Perth Glory", "date": "2026-12-30" },
+      { "home": "Central Coast Mariners", "away": "Melbourne City FC", "date": "2026-12-31" },
+      { "home": "Auckland FC", "away": "Adelaide United", "date": "2027-01-01" },
+      { "home": "Western Sydney Wanderers FC", "away": "Macarthur", "date": "2027-01-01" },
+      { "home": "Wellington Phoenix", "away": "Newcastle Jets", "date": "2027-01-02" },
+      { "home": "Sydney FC", "away": "Brisbane Roar", "date": "2027-01-02" },
+      { "home": "Melbourne Victory", "away": "Perth Glory", "date": "2027-01-03" },
+      { "home": "Central Coast Mariners", "away": "Western Sydney Wanderers FC", "date": "2027-01-08" },
+      { "home": "Perth Glory", "away": "Macarthur", "date": "2027-01-08" },
+      { "home": "Newcastle Jets", "away": "Auckland FC", "date": "2027-01-09" },
+      { "home": "Brisbane Roar", "away": "Melbourne Victory", "date": "2027-01-09" },
+      { "home": "Adelaide United", "away": "Sydney FC", "date": "2027-01-09" },
+      { "home": "Melbourne City FC", "away": "Wellington Phoenix", "date": "2027-01-10" },
+      { "home": "Macarthur", "away": "Wellington Phoenix", "date": "2027-01-14" },
+      { "home": "Melbourne Victory", "away": "Auckland FC", "date": "2027-01-15" },
+      { "home": "Melbourne City FC", "away": "Brisbane Roar", "date": "2027-01-16" },
+      { "home": "Sydney FC", "away": "Newcastle Jets", "date": "2027-01-16" },
+      { "home": "Perth Glory", "away": "Central Coast Mariners", "date": "2027-01-16" },
+      { "home": "Adelaide United", "away": "Western Sydney Wanderers FC", "date": "2027-01-17" },
+      { "home": "Newcastle Jets", "away": "Melbourne City FC", "date": "2027-01-19" },
+      { "home": "Western Sydney Wanderers FC", "away": "Melbourne City FC", "date": "2027-01-22" },
+      { "home": "Brisbane Roar", "away": "Wellington Phoenix", "date": "2027-01-23" },
+      { "home": "Newcastle Jets", "away": "Central Coast Mariners", "date": "2027-01-23" },
+      { "home": "Auckland FC", "away": "Perth Glory", "date": "2027-01-24" },
+      { "home": "Macarthur", "away": "Adelaide United", "date": "2027-01-25" },
+      { "home": "Melbourne Victory", "away": "Sydney FC", "date": "2027-01-26" },
+      { "home": "Adelaide United", "away": "Melbourne City FC", "date": "2027-01-29" },
+      { "home": "Wellington Phoenix", "away": "Perth Glory", "date": "2027-01-30" },
+      { "home": "Newcastle Jets", "away": "Melbourne Victory", "date": "2027-01-30" },
+      { "home": "Western Sydney Wanderers FC", "away": "Sydney FC", "date": "2027-01-30" },
+      { "home": "Auckland FC", "away": "Brisbane Roar", "date": "2027-01-31" },
+      { "home": "Central Coast Mariners", "away": "Macarthur", "date": "2027-01-31" }
     ]
   },
+  /*
   // ============================================================
     //  NEW ZEALAND - NATIONAL LEAGUE
     // ============================================================
@@ -1711,7 +2077,7 @@ const leaguesData = {
 
     ]
   },
-
+*/
     // ============================================================
     //  JAPAN - J1 LEAGUE
     // ============================================================
@@ -1744,13 +2110,6 @@ const leaguesData = {
       { "rank": 20, "team": "Avispa Fukuoka", "MP": 18, "MW": 3, "MD": 8, "ML": 7, "GF": 17, "GA": 27, "logo": "japan/avispa.png" }
     ],
     "fixtures": [
-      { "home": "Yokohama FM", "away": "V-Varen Nagasaki", "date": "2026-12-13" },
-      { "home": "Kyoto Sanga", "away": "JEF United", "date": "2026-12-13" },
-      { "home": "Sanfrecce", "away": "Kashima Antlers", "date": "2026-12-13" },
-      { "home": "Okayama", "away": "Kashiwa Reysol", "date": "2026-12-13" },
-      { "home": "Urawa Reds", "away": "Kawasaki", "date": "2026-12-13" },
-      { "home": "Nagoya", "away": "Mito HollyHock", "date": "2026-12-13" },
-      { "home": "Avispa Fukuoka", "away": "FC Tokyo", "date": "2026-12-13" },
       { "home": "Kashima Antlers", "away": "Machida Zelvia", "date": "2026-12-16" },
       { "home": "Gamba Osaka", "away": "Kashiwa Reysol", "date": "2026-12-16" },
       { "home": "JEF United", "away": "Cerezo Osaka", "date": "2026-12-19" },
@@ -1765,7 +2124,7 @@ const leaguesData = {
       { "home": "Gamba Osaka", "away": "Machida Zelvia", "date": "2026-12-19" }
     ]
   },
-
+/*
     // ============================================================
     //  CHINA - SUPER LEAGUE
     // ============================================================
@@ -1797,7 +2156,7 @@ const leaguesData = {
 
     ]
   },
-  
+  */
   // ============================================================
     //  KUWAIT - PREMIER LEAGUE
     // ============================================================
@@ -1819,8 +2178,6 @@ const leaguesData = {
       { "rank": 10, "team": "Jahra", "MP": 18, "MW": 2, "MD": 2, "ML": 14, "GF": 11, "GA": 39, "logo": "kuwait/jahra.png" }
     ],
     "fixtures": [
-      { "home": "Al Sulaibikhat", "away": "Al Tadhamon", "date": "2026-12-13" },
-      { "home": "Al Sahel", "away": "Jahra", "date": "2026-12-13" },
       { "home": "Kuwait SC", "away": "Al-Fahaheel", "date": "2026-12-14" },
       { "home": "Kazma", "away": "Al-Nasr", "date": "2026-12-14" },
       { "home": "Al-Arabi", "away": "Al-Salmiya", "date": "2026-12-17" },
