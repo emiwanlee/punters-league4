@@ -357,12 +357,86 @@ const leaguesData = {
       { "rank": 20, "team": "Wolves", "MP": 38, "MW": 3, "MD": 11, "ML": 24, "GF": 27, "GA": 68, "logo": "england/wolves.png" }
     ],
     "fixtures": [
-      { "home": "Brighton", "away": "Everton", "date": "2026-12-13" },
-      { "home": "Sunderland", "away": "Nottm Forest", "date": "2026-12-13" },
-      { "home": "Arsenal", "away": "Bournemouth", "date": "2026-12-13" },
-      { "home": "Coventry", "away": "Aston Villa", "date": "2026-12-13" },
-      { "home": "Palace", "away": "Man Utd", "date": "2026-12-13" },
-      { "home": "Hull", "away": "Spurs", "date": "2026-12-14" }
+{ "home": "Brentford", "away": "Newcastle", "date": "2026-12-19" },
+      { "home": "Bournemouth", "away": "Coventry", "date": "2026-12-19" },
+      { "home": "Leeds", "away": "Fulham", "date": "2026-12-19" },
+      { "home": "Man City", "away": "Hull", "date": "2026-12-19" },
+      { "home": "Liverpool", "away": "Spurs", "date": "2026-12-19" },
+      { "home": "Sunderland", "away": "Palace", "date": "2026-12-20" },
+      { "home": "Brighton", "away": "Ipswich Town", "date": "2026-12-20" },
+      { "home": "Nottm Forest", "away": "Everton", "date": "2026-12-20" },
+      { "home": "Arsenal", "away": "Man Utd", "date": "2026-12-20" },
+      { "home": "Chelsea", "away": "Aston Villa", "date": "2026-12-21" },
+      { "home": "Aston Villa", "away": "Leeds", "date": "2026-12-26" },
+      { "home": "Ipswich Town", "away": "Brentford", "date": "2026-12-26" },
+      { "home": "Everton", "away": "Sunderland", "date": "2026-12-26" },
+      { "home": "Spurs", "away": "Bournemouth", "date": "2026-12-26" },
+      { "home": "Fulham", "away": "Brighton", "date": "2026-12-26" },
+      { "home": "Hull", "away": "Liverpool", "date": "2026-12-26" },
+      { "home": "Newcastle", "away": "Man City", "date": "2026-12-26" },
+      { "home": "Coventry", "away": "Chelsea", "date": "2026-12-27" },
+      { "home": "Man Utd", "away": "Nottm Forest", "date": "2026-12-27" },
+      { "home": "Palace", "away": "Arsenal", "date": "2026-12-27" },
+      { "home": "Hull", "away": "Leeds", "date": "2026-12-29" },
+      { "home": "Spurs", "away": "Brighton", "date": "2026-12-29" },
+      { "home": "Everton", "away": "Man City", "date": "2026-12-29" },
+      { "home": "Palace", "away": "Bournemouth", "date": "2026-12-30" },
+      { "home": "Coventry", "away": "Brentford", "date": "2026-12-30" },
+      { "home": "Fulham", "away": "Arsenal", "date": "2026-12-30" },
+      { "home": "Man Utd", "away": "Sunderland", "date": "2026-12-30" },
+      { "home": "Newcastle", "away": "Nottm Forest", "date": "2026-12-30" },
+      { "home": "Aston Villa", "away": "Liverpool", "date": "2026-12-30" },
+      { "home": "Ipswich Town", "away": "Chelsea", "date": "2026-12-30" },
+      { "home": "Leeds", "away": "Everton", "date": "2027-01-01" },
+      { "home": "Brighton", "away": "Man Utd", "date": "2027-01-02" },
+      { "home": "Sunderland", "away": "Hull", "date": "2027-01-02" },
+      { "home": "Arsenal", "away": "Ipswich Town", "date": "2027-01-02" },
+      { "home": "Liverpool", "away": "Coventry", "date": "2027-01-02" },
+      { "home": "Brentford", "away": "Palace", "date": "2027-01-02" },
+      { "home": "Nottm Forest", "away": "Fulham", "date": "2027-01-02" },
+      { "home": "Bournemouth", "away": "Aston Villa", "date": "2027-01-02" },
+      { "home": "Chelsea", "away": "Newcastle", "date": "2027-01-03" },
+      { "home": "Man City", "away": "Spurs", "date": "2027-01-03" },
+      { "home": "Nottm Forest", "away": "Hull", "date": "2027-01-05" },
+      { "home": "Arsenal", "away": "Brentford", "date": "2027-01-05" },
+      { "home": "Brighton", "away": "Bournemouth", "date": "2027-01-05" },
+      { "home": "Everton", "away": "Aston Villa", "date": "2027-01-05" },
+      { "home": "Sunderland", "away": "Liverpool", "date": "2027-01-05" },
+      { "home": "Ipswich Town", "away": "Coventry", "date": "2027-01-06" },
+      { "home": "Fulham", "away": "Spurs", "date": "2027-01-06" },
+      { "home": "Palace", "away": "Chelsea", "date": "2027-01-06" },
+      { "home": "Leeds", "away": "Man City", "date": "2027-01-06" },
+      { "home": "Man Utd", "away": "Newcastle", "date": "2027-01-07" },
+      { "home": "Coventry", "away": "Everton", "date": "2027-01-16" },
+      { "home": "Liverpool", "away": "Palace", "date": "2027-01-16" },
+      { "home": "Newcastle", "away": "Fulham", "date": "2027-01-16" },
+      { "home": "Hull", "away": "Arsenal", "date": "2027-01-16" },
+      { "home": "Man City", "away": "Nottm Forest", "date": "2027-01-16" },
+      { "home": "Chelsea", "away": "Sunderland", "date": "2027-01-16" },
+      { "home": "Aston Villa", "away": "Man Utd", "date": "2027-01-16" },
+      { "home": "Bournemouth", "away": "Ipswich Town", "date": "2027-01-17" },
+      { "home": "Spurs", "away": "Leeds", "date": "2027-01-17" },
+      { "home": "Brentford", "away": "Brighton", "date": "2027-01-18" },
+      { "home": "Ipswich Town", "away": "Hull", "date": "2027-01-23" },
+      { "home": "Fulham", "away": "Aston Villa", "date": "2027-01-23" },
+      { "home": "Arsenal", "away": "Newcastle", "date": "2027-01-23" },
+      { "home": "Brighton", "away": "Man City", "date": "2027-01-23" },
+      { "home": "Palace", "away": "Spurs", "date": "2027-01-24" },
+      { "home": "Sunderland", "away": "Coventry", "date": "2027-01-24" },
+      { "home": "Everton", "away": "Brentford", "date": "2027-01-24" },
+      { "home": "Nottm Forest", "away": "Bournemouth", "date": "2027-01-24" },
+      { "home": "Man Utd", "away": "Liverpool", "date": "2027-01-24" },
+      { "home": "Leeds", "away": "Chelsea", "date": "2027-01-25" },
+      { "home": "Liverpool", "away": "Everton", "date": "2027-01-30" },
+      { "home": "Newcastle", "away": "Brighton", "date": "2027-01-30" },
+      { "home": "Aston Villa", "away": "Ipswich Town", "date": "2027-01-30" },
+      { "home": "Chelsea", "away": "Nottm Forest", "date": "2027-01-30" },
+      { "home": "Spurs", "away": "Sunderland", "date": "2027-01-31" },
+      { "home": "Hull", "away": "Palace", "date": "2027-01-31" },
+      { "home": "Coventry", "away": "Leeds", "date": "2027-01-31" },
+      { "home": "Bournemouth", "away": "Fulham", "date": "2027-01-31" },
+      { "home": "Man City", "away": "Arsenal", "date": "2027-01-31" },
+      { "home": "Brentford", "away": "Man Utd", "date": "2027-02-01" }
     ]
   },
 	
@@ -398,16 +472,6 @@ const leaguesData = {
       { "rank": 20, "team": "Real Oviedo", "MP": 38, "MW": 6, "MD": 11, "ML": 21, "GF": 26, "GA": 60, "logo": "spain/realoviedo.png" }
     ],
     "fixtures": [
-      { "home": "Deportivo", "away": "Athletic", "date": "2026-12-13" },
-      { "home": "Espanyol", "away": "Celta", "date": "2026-12-13" },
-      { "home": "Real Madrid", "away": "Osasuna", "date": "2026-12-13" },
-      { "home": "Málaga", "away": "Barcelona", "date": "2026-12-13" },
-      { "home": "Atlético Madrid", "away": "Valencia", "date": "2026-12-13" },
-      { "home": "Villarreal", "away": "Rayo Vallecano", "date": "2026-12-13" },
-      { "home": "Elche", "away": "Sevilla", "date": "2026-12-13" },
-      { "home": "Levante", "away": "Alavés", "date": "2026-12-13" },
-      { "home": "Betis", "away": "Racing Santander", "date": "2026-12-13" },
-      { "home": "Real Sociedad", "away": "Getafe", "date": "2026-12-13" },
       { "home": "Valencia", "away": "Espanyol", "date": "2026-12-20" },
       { "home": "Barcelona", "away": "Real Sociedad", "date": "2026-12-20" },
       { "home": "Rayo Vallecano", "away": "Málaga", "date": "2026-12-20" },
@@ -521,9 +585,6 @@ const leaguesData = {
       { "rank": 20, "team": "Pisa", "MP": 38, "MW": 2, "MD": 12, "ML": 24, "GF": 26, "GA": 71, "logo": "italy/pisa.png" }
     ],
     "fixtures": [
-
-{ "home": "Atalanta", "away": "Genoa", "date": "2026-12-14" },
-      { "home": "Juventus", "away": "Monza", "date": "2026-12-14" },
       { "home": "Frosinone", "away": "Lazio", "date": "2026-12-18" },
       { "home": "Lecce", "away": "Inter", "date": "2026-12-18" },
       { "home": "Sassuolo", "away": "Parma", "date": "2026-12-19" },
@@ -756,7 +817,6 @@ const leaguesData = {
       { "rank": 18, "team": "AVS", "MP": 34, "MW": 3, "MD": 12, "ML": 19, "GF": 27, "GA": 67, "logo": "portugal/avs.png" }
     ],
 	"fixtures":[
-      { "home": "Benfica", "away": "Braga", "date": "2026-12-14" },
       { "home": "Sporting", "away": "Estoril", "date": "2026-12-20" },
       { "home": "Nacional", "away": "Moreirense", "date": "2026-12-20" },
       { "home": "Estrela Amadora", "away": "Marítimo", "date": "2026-12-20" },
@@ -883,8 +943,6 @@ const leaguesData = {
       { "rank": 14, "team": "Paralimni", "MP": 26, "MW": 0, "MD": 1, "ML": 25, "GF": 5, "GA": 67, "logo": "cyprus/paralimni.png" }
     ],
     "fixtures": [
-      { "home": "Pafos", "away": "Karmiotissa", "date": "2026-12-14" },
-      { "home": "Omonia Aradippou", "away": "Omonoia", "date": "2026-12-15" },
       { "home": "Karmiotissa", "away": "Omonia 29is Maiou", "date": "2026-12-19" },
       { "home": "Anorthosis", "away": "Apollon", "date": "2026-12-19" },
       { "home": "AEK", "away": "Nea Salamis", "date": "2026-12-20" },
@@ -1061,9 +1119,7 @@ const leaguesData = {
       { "rank": 24, "team": "Doncaster", "MP": 46, "MW": 8, "MD": 12, "ML": 26, "GF": 38, "GA": 73, "logo": "england/doncaster.png" }
     ],
     "fixtures": [
-      { "home": "Doncaster", "away": "Oxford Utd", "date": "2026-12-15" },
-      { "home": "Barnsley", "away": "MK Dons", "date": "2026-12-15" },
-      { "home": "Peterborough", "away": "Notts County", "date": "2026-12-15" }
+
     ]
   },
 
@@ -1104,7 +1160,6 @@ const leaguesData = {
       { "rank": 24, "team": "Rotherham", "MP": 46, "MW": 7, "MD": 13, "ML": 26, "GF": 34, "GA": 68, "logo": "england/rotherham.png" }
     ],
     "fixtures": [
-      { "home": "Colchester", "away": "Port Vale", "date": "2026-12-15" },
       { "home": "Crewe", "away": "Salford City", "date": "2026-12-17" },
       { "home": "Northampton Town", "away": "Exeter City", "date": "2026-12-19" },
       { "home": "Walsall", "away": "Shrewsbury", "date": "2026-12-19" },
@@ -1154,7 +1209,6 @@ const leaguesData = {
       { "rank": 22, "team": "Celta de Vigo II", "MP": 42, "MW": 7, "MD": 13, "ML": 22, "GF": 30, "GA": 58, "logo": "spain/celtavigoii.png" }
     ],
     "fixtures": [
-      { "home": "Eldense", "away": "FC Andorra", "date": "2026-12-14" },
       { "home": "Albacete", "away": "Mallorca", "date": "2026-12-20" },
       { "home": "Almería", "away": "Valladolid", "date": "2026-12-20" },
       { "home": "FC Andorra", "away": "Cádiz", "date": "2026-12-20" },
@@ -1204,7 +1258,6 @@ const leaguesData = {
       { "rank": 14, "team": "Asteras Tripolis", "MP": 26, "MW": 3, "MD": 8, "ML": 15, "GF": 22, "GA": 41, "logo": "greece/asterastripolis.png" }
     ],
     "fixtures": [
- { "home": "Atromitos", "away": "AEK", "date": "2026-12-16" },
       { "home": "Volos", "away": "Levadiakos", "date": "2026-12-19" },
       { "home": "Asteras Tripolis", "away": "PAOK", "date": "2026-12-19" },
       { "home": "Kifisia", "away": "Atromitos", "date": "2026-12-19" },
@@ -1369,7 +1422,6 @@ const leaguesData = {
         { rank: 18, team: "Amiens", MP: 34, MW: 6, MD: 6, ML: 22, GF: 37, GA: 65, logo: "france/amiens.png" }
     ],
     fixtures: [
-      { "home": "Sochaux", "away": "Montpellier", "date": "2026-12-14" },
       { "home": "Metz", "away": "AS Nancy Lorraine", "date": "2027-01-02" },
       { "home": "Clermont", "away": "Pau", "date": "2027-01-02" },
       { "home": "Dijon", "away": "Nantes", "date": "2027-01-02" },
@@ -1453,8 +1505,6 @@ const leaguesData = {
       { "rank": 20, "team": "Jong Ajax", "MP": 38, "MW": 9, "MD": 8, "ML": 21, "GF": 50, "GA": 73, "logo": "netherlands/jongajax.png" }
     ],
     "fixtures": [
-{ "home": "FC Emmen", "away": "Helmond Sport", "date": "2026-12-14" },
-      { "home": "FC Volendam", "away": "FC Eindhoven", "date": "2026-12-14" },
       { "home": "NAC", "away": "Roda", "date": "2026-12-18" },
       { "home": "FC Volendam", "away": "FC Emmen", "date": "2026-12-18" },
       { "home": "MVV", "away": "TOP Oss", "date": "2026-12-18" },
@@ -1875,7 +1925,7 @@ const leaguesData = {
       { "rank": 18, "team": "Atlante", "MP": 17, "MW": 3, "MD": 4, "ML": 10, "GF": 15, "GA": 30, "logo": "mexico/atlante.png" }
     ],
     "fixtures": [
-      { "home": "Guadalajara", "away": "Cruz Azul", "date": "2026-12-14" }
+
     ]
   },
   /*
@@ -2110,8 +2160,6 @@ const leaguesData = {
       { "rank": 20, "team": "Avispa Fukuoka", "MP": 18, "MW": 3, "MD": 8, "ML": 7, "GF": 17, "GA": 27, "logo": "japan/avispa.png" }
     ],
     "fixtures": [
-      { "home": "Kashima Antlers", "away": "Machida Zelvia", "date": "2026-12-16" },
-      { "home": "Gamba Osaka", "away": "Kashiwa Reysol", "date": "2026-12-16" },
       { "home": "JEF United", "away": "Cerezo Osaka", "date": "2026-12-19" },
       { "home": "Kyoto Sanga", "away": "Okayama", "date": "2026-12-19" },
       { "home": "Mito HollyHock", "away": "FC Tokyo", "date": "2026-12-19" },
