@@ -2053,7 +2053,7 @@ const leaguesData = {
       { "rank": 12, "team": "Western Sydney Wanderers FC", "MP": 26, "MW": 5, "MD": 6, "ML": 15, "GF": 27, "GA": 43, "logo": "australia/wsw.png" }
     ],
     "fixtures": [
-     { "home": "Adelaide United", "away": "Brisbane Roar", "date": "2026-12-17" },
+  
       { "home": "Sydney FC", "away": "Perth Glory", "date": "2026-12-18" },
       { "home": "Wellington Phoenix", "away": "Auckland FC", "date": "2026-12-19" },
       { "home": "Brisbane Roar", "away": "Western Sydney Wanderers FC", "date": "2026-12-19" },
@@ -2225,9 +2225,6 @@ const leaguesData = {
       { "rank": 10, "team": "Jahra", "MP": 18, "MW": 2, "MD": 2, "ML": 14, "GF": 11, "GA": 39, "logo": "kuwait/jahra.png" }
     ],
     "fixtures": [
-      { "home": "Kuwait SC", "away": "Al-Fahaheel", "date": "2026-12-14" },
-      { "home": "Kazma", "away": "Al-Nasr", "date": "2026-12-14" },
-      { "home": "Al-Arabi", "away": "Al-Salmiya", "date": "2026-12-17" },
       { "home": "Qadsia", "away": "Al Sahel", "date": "2026-12-18" },
       { "home": "Kuwait SC", "away": "Kazma", "date": "2026-12-18" }
     ]
