@@ -1160,7 +1160,6 @@ const leaguesData = {
       { "rank": 24, "team": "Rotherham", "MP": 46, "MW": 7, "MD": 13, "ML": 26, "GF": 34, "GA": 68, "logo": "england/rotherham.png" }
     ],
     "fixtures": [
-      { "home": "Crewe", "away": "Salford City", "date": "2026-12-17" },
       { "home": "Northampton Town", "away": "Exeter City", "date": "2026-12-19" },
       { "home": "Walsall", "away": "Shrewsbury", "date": "2026-12-19" },
       { "home": "Swindon Town", "away": "Tranmere", "date": "2026-12-19" },
