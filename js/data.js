@@ -514,7 +514,6 @@ const leaguesData = {
       { "rank": 18, "team": "St. Pauli", "MP": 34, "MW": 6, "MD": 8, "ML": 20, "GF": 29, "GA": 60, "logo": "germany/stpauli.png" }
     ],
     "fixtures": [
-      { "home": "Bayern", "away": "Werder", "date": "2026-12-18" },
       { "home": "Leverkusen", "away": "Eintracht Frankfurt", "date": "2026-12-19" },
       { "home": "Mainz", "away": "Köln", "date": "2026-12-19" },
       { "home": "Augsburg", "away": "Paderborn", "date": "2026-12-19" },
@@ -585,8 +584,6 @@ const leaguesData = {
       { "rank": 20, "team": "Pisa", "MP": 38, "MW": 2, "MD": 12, "ML": 24, "GF": 26, "GA": 71, "logo": "italy/pisa.png" }
     ],
     "fixtures": [
-      { "home": "Frosinone", "away": "Lazio", "date": "2026-12-18" },
-      { "home": "Lecce", "away": "Inter", "date": "2026-12-18" },
       { "home": "Sassuolo", "away": "Parma", "date": "2026-12-19" },
       { "home": "Milan", "away": "Como", "date": "2026-12-19" },
       { "home": "Roma", "away": "Juventus", "date": "2026-12-19" },
@@ -739,7 +736,6 @@ const leaguesData = {
       { "rank": 18, "team": "Heracles", "MP": 34, "MW": 5, "MD": 4, "ML": 25, "GF": 35, "GA": 85, "logo": "netherlands/heracles.png" }
     ],
     "fixtures": [
-      { "home": "Telstar", "away": "Willem II", "date": "2026-12-18" },
       { "home": "Excelsior", "away": "AZ Alkmaar", "date": "2026-12-19" },
       { "home": "Fortuna Sittard", "away": "Sparta Rotterdam", "date": "2026-12-19" },
       { "home": "Utrecht", "away": "Heerenveen", "date": "2026-12-19" },
@@ -866,7 +862,6 @@ const leaguesData = {
       { "rank": 16, "team": "Dender", "MP": 30, "MW": 3, "MD": 10, "ML": 17, "GF": 24, "GA": 51, "logo": "belgium/dender.png" }
     ],
     "fixtures": [
-      { "home": "Antwerp", "away": "OH Leuven", "date": "2026-12-18" },
       { "home": "Beveren", "away": "Mechelen", "date": "2026-12-19" },
       { "home": "Cercle Brugge", "away": "Zulte Waregem", "date": "2026-12-19" },
       { "home": "Charleroi", "away": "Genk", "date": "2026-12-19" },
@@ -985,7 +980,6 @@ const leaguesData = {
       { "rank": 24, "team": "Lincoln City", "MP": 46, "MW": 6, "MD": 10, "ML": 30, "GF": 30, "GA": 82, "logo": "england/lincoln.png" }
     ],
     "fixtures": [
- { "home": "West Brom", "away": "Sheffield United", "date": "2026-12-18" },
       { "home": "Swansea", "away": "Preston", "date": "2026-12-19" },
       { "home": "Birmingham", "away": "West Ham", "date": "2026-12-19" },
       { "home": "Bristol City", "away": "Cardiff City", "date": "2026-12-19" },
@@ -1328,7 +1322,6 @@ const leaguesData = {
       { "rank": 20, "team": "FCS", "MP": 38, "MW": 6, "MD": 12, "ML": 20, "GF": 30, "GA": 55, "logo": "italy/fcs.png" }
     ],
     "fixtures": [
-       { "home": "Verona", "away": "Cremonese", "date": "2026-12-18" },
       { "home": "Carrarese", "away": "Avellino", "date": "2026-12-19" },
       { "home": "Juve Stabia", "away": "Mantova", "date": "2026-12-19" },
       { "home": "Padova", "away": "Cesena", "date": "2026-12-19" },
@@ -1461,7 +1454,6 @@ const leaguesData = {
       { "rank": 18, "team": "Preußen Münster", "MP": 34, "MW": 6, "MD": 12, "ML": 16, "GF": 38, "GA": 61, "logo": "germany/preussenmunster.png" }
     ],
     "fixtures": [
-      { "home": "Nürnberg", "away": "Osnabrück", "date": "2026-12-18" },
       { "home": "Energie Cottbus", "away": "Holstein Kiel", "date": "2026-12-18" },
       { "home": "St. Pauli", "away": "Hertha", "date": "2026-12-19" },
       { "home": "Wolfsburg", "away": "Arminia", "date": "2026-12-19" },
@@ -1504,14 +1496,6 @@ const leaguesData = {
       { "rank": 20, "team": "Jong Ajax", "MP": 38, "MW": 9, "MD": 8, "ML": 21, "GF": 50, "GA": 73, "logo": "netherlands/jongajax.png" }
     ],
     "fixtures": [
-      { "home": "NAC", "away": "Roda", "date": "2026-12-18" },
-      { "home": "FC Volendam", "away": "FC Emmen", "date": "2026-12-18" },
-      { "home": "MVV", "away": "TOP Oss", "date": "2026-12-18" },
-      { "home": "Helmond Sport", "away": "Jong AZ", "date": "2026-12-18" },
-      { "home": "RKC Waalwijk", "away": "Jong Ajax", "date": "2026-12-18" },
-      { "home": "Jong PSV", "away": "FC Eindhoven", "date": "2026-12-18" },
-      { "home": "De Graafschap", "away": "Heracles", "date": "2026-12-18" },
-      { "home": "Dordrecht", "away": "Den Bosch", "date": "2026-12-18" },
       { "home": "VVV", "away": "Jong FC Utrecht", "date": "2026-12-19" },
       { "home": "Almere", "away": "Vitesse", "date": "2026-12-19" },
       { "home": "Den Bosch", "away": "De Graafschap", "date": "2027-01-08" },
@@ -1567,7 +1551,6 @@ const leaguesData = {
         { rank: 16, team: "Dender", MP: 30, MW: 3, MD: 10, ML: 17, GF: 24, GA: 51, logo: "belgium/dender.png" }
     ],
     fixtures: [
-      { "home": "Antwerp", "away": "OH Leuven", "date": "2026-12-18" },
       { "home": "Beveren", "away": "Mechelen", "date": "2026-12-19" },
       { "home": "Cercle Brugge", "away": "Zulte Waregem", "date": "2026-12-19" },
       { "home": "Charleroi", "away": "Genk", "date": "2026-12-19" },
@@ -1643,8 +1626,6 @@ const leaguesData = {
         { rank: 17, team: "Olympic Charleroi", MP: 32, MW: 3, MD: 7, ML: 22, GF: 26, GA: 68, logo: "belgium/roccharleroi.png" }
     ],
     fixtures: [
-      { "home": "Patro Eisden", "away": "Virton", "date": "2026-12-18" },
-      { "home": "RSCA", "away": "Seraing", "date": "2026-12-18" },
       { "home": "Jong KAA Gent", "away": "RFC Liège", "date": "2026-12-19" },
       { "home": "Dender", "away": "Eupen", "date": "2026-12-19" },
       { "home": "Club NXT", "away": "Francs Borains", "date": "2026-12-19" },
@@ -1998,7 +1979,67 @@ const leaguesData = {
 
     ]
   },
+
   */
+  
+  "Israel Liga Ha'Al": {
+    "id": "israel-liga-haal",
+    "logo": "israel/ligahaal.png",
+    "isBasketball": false,
+    "season": "2025-26",
+    "teams": [
+      { "rank": 1, "team": "H. Beer-Sheva", "MP": 26, "MW": 18, "MD": 5, "ML": 3, "GF": 58, "GA": 25, "logo": "israel/hbeersheva.png" },
+      { "rank": 2, "team": "Beitar Jerusalem", "MP": 26, "MW": 17, "MD": 6, "ML": 3, "GF": 61, "GA": 29, "logo": "israel/beitarjerusalem.png" },
+      { "rank": 3, "team": "M. Tel-Aviv", "MP": 26, "MW": 14, "MD": 7, "ML": 5, "GF": 55, "GA": 32, "logo": "israel/mtelaviv.png" },
+      { "rank": 4, "team": "Hapoel Tel Aviv", "MP": 26, "MW": 15, "MD": 6, "ML": 5, "GF": 46, "GA": 26, "logo": "israel/hapoeltelaviv.png" },
+      { "rank": 5, "team": "Maccabi Haifa", "MP": 26, "MW": 11, "MD": 9, "ML": 6, "GF": 50, "GA": 28, "logo": "israel/maccabihaifa.png" },
+      { "rank": 6, "team": "H. Petach-Tikva", "MP": 26, "MW": 9, "MD": 10, "ML": 7, "GF": 41, "GA": 36, "logo": "israel/hpetachtikva.png" },
+      { "rank": 7, "team": "M. Netanya", "MP": 26, "MW": 10, "MD": 5, "ML": 11, "GF": 45, "GA": 55, "logo": "israel/mnetanya.png" },
+      { "rank": 8, "team": "Bnei Sakhnin", "MP": 26, "MW": 8, "MD": 8, "ML": 10, "GF": 27, "GA": 35, "logo": "israel/bneisakhnin.png" },
+      { "rank": 9, "team": "H. Kiryat Shmona", "MP": 26, "MW": 7, "MD": 6, "ML": 13, "GF": 37, "GA": 46, "logo": "israel/hkiryatshmona.png" },
+      { "rank": 10, "team": "H. Haifa", "MP": 26, "MW": 6, "MD": 7, "ML": 13, "GF": 31, "GA": 44, "logo": "israel/hhaifa.png" },
+      { "rank": 11, "team": "Ashdod", "MP": 26, "MW": 5, "MD": 9, "ML": 12, "GF": 32, "GA": 50, "logo": "israel/ashdod.png" },
+      { "rank": 12, "team": "Hapoel Jerusalem", "MP": 26, "MW": 4, "MD": 9, "ML": 13, "GF": 22, "GA": 37, "logo": "israel/hapoeljerusalem.png" },
+      { "rank": 13, "team": "Ironi Tiberias", "MP": 26, "MW": 7, "MD": 6, "ML": 13, "GF": 32, "GA": 52, "logo": "israel/ironitiberias.png" },
+      { "rank": 14, "team": "Maccabi Bnei Reineh", "MP": 26, "MW": 3, "MD": 3, "ML": 20, "GF": 17, "GA": 59, "logo": "israel/maccabibneireineh.png" }
+    ],
+    "fixtures": [
+      { "home": "Hapoel Tel Aviv", "away": "H. Haifa", "date": "2026-12-18" },
+      { "home": "M. Petach-Tikva", "away": "Bnei Sakhnin", "date": "2026-12-19" },
+      { "home": "Ironi Tiberias", "away": "H. Kiryat Shmona", "date": "2026-12-19" },
+      { "home": "M. Netanya", "away": "Beitar Jerusalem", "date": "2026-12-19" },
+      { "home": "H. Beer-Sheva", "away": "Hapoel Ramat Gan", "date": "2026-12-20" },
+      { "home": "Maccabi Haifa", "away": "M. Tel-Aviv", "date": "2026-12-21" },
+      { "home": "H. Kiryat Shmona", "away": "Hapoel Jerusalem", "date": "2026-12-29" },
+      { "home": "Ironi Tiberias", "away": "M. Petach-Tikva", "date": "2026-12-29" },
+      { "home": "H. Petach-Tikva", "away": "Maccabi Haifa", "date": "2026-12-29" },
+      { "home": "Beitar Jerusalem", "away": "Bnei Sakhnin", "date": "2026-12-29" },
+      { "home": "H. Haifa", "away": "M. Netanya", "date": "2026-12-30" },
+      { "home": "Hapoel Ramat Gan", "away": "Hapoel Tel Aviv", "date": "2026-12-30" },
+      { "home": "M. Tel-Aviv", "away": "H. Beer-Sheva", "date": "2026-12-30" },
+      { "home": "Maccabi Haifa", "away": "H. Kiryat Shmona", "date": "2027-01-02" },
+      { "home": "M. Netanya", "away": "Hapoel Ramat Gan", "date": "2027-01-02" },
+      { "home": "Hapoel Jerusalem", "away": "Ironi Tiberias", "date": "2027-01-02" },
+      { "home": "Bnei Sakhnin", "away": "H. Haifa", "date": "2027-01-02" },
+      { "home": "M. Petach-Tikva", "away": "Beitar Jerusalem", "date": "2027-01-02" },
+      { "home": "H. Beer-Sheva", "away": "H. Petach-Tikva", "date": "2027-01-03" },
+      { "home": "Hapoel Tel Aviv", "away": "M. Tel-Aviv", "date": "2027-01-04" },
+      { "home": "H. Petach-Tikva", "away": "Hapoel Tel Aviv", "date": "2027-01-09" },
+      { "home": "Hapoel Jerusalem", "away": "M. Petach-Tikva", "date": "2027-01-09" },
+      { "home": "Ironi Tiberias", "away": "Maccabi Haifa", "date": "2027-01-09" },
+      { "home": "M. Tel-Aviv", "away": "M. Netanya", "date": "2027-01-09" },
+      { "home": "Hapoel Ramat Gan", "away": "Bnei Sakhnin", "date": "2027-01-09" },
+      { "home": "H. Kiryat Shmona", "away": "H. Beer-Sheva", "date": "2027-01-09" },
+      { "home": "H. Haifa", "away": "Beitar Jerusalem", "date": "2027-01-09" },
+      { "home": "Beitar Jerusalem", "away": "Hapoel Ramat Gan", "date": "2027-01-16" },
+      { "home": "M. Netanya", "away": "H. Petach-Tikva", "date": "2027-01-16" },
+      { "home": "Hapoel Tel Aviv", "away": "H. Kiryat Shmona", "date": "2027-01-16" },
+      { "home": "H. Beer-Sheva", "away": "Ironi Tiberias", "date": "2027-01-16" },
+      { "home": "M. Petach-Tikva", "away": "H. Haifa", "date": "2027-01-16" },
+      { "home": "Bnei Sakhnin", "away": "M. Tel-Aviv", "date": "2027-01-16" },
+      { "home": "Maccabi Haifa", "away": "Hapoel Jerusalem", "date": "2027-01-16" }
+    ]
+  },
 	  // ============================================================
     //  WNBA
     // ============================================================
@@ -2053,8 +2094,6 @@ const leaguesData = {
       { "rank": 12, "team": "Western Sydney Wanderers FC", "MP": 26, "MW": 5, "MD": 6, "ML": 15, "GF": 27, "GA": 43, "logo": "australia/wsw.png" }
     ],
     "fixtures": [
-  
-      { "home": "Sydney FC", "away": "Perth Glory", "date": "2026-12-18" },
       { "home": "Wellington Phoenix", "away": "Auckland FC", "date": "2026-12-19" },
       { "home": "Brisbane Roar", "away": "Western Sydney Wanderers FC", "date": "2026-12-19" },
       { "home": "Melbourne City FC", "away": "Melbourne Victory", "date": "2026-12-19" },
@@ -2203,7 +2242,7 @@ const leaguesData = {
 
     ]
   },
-  */
+  
   // ============================================================
     //  KUWAIT - PREMIER LEAGUE
     // ============================================================
@@ -2225,11 +2264,10 @@ const leaguesData = {
       { "rank": 10, "team": "Jahra", "MP": 18, "MW": 2, "MD": 2, "ML": 14, "GF": 11, "GA": 39, "logo": "kuwait/jahra.png" }
     ],
     "fixtures": [
-      { "home": "Qadsia", "away": "Al Sahel", "date": "2026-12-18" },
-      { "home": "Kuwait SC", "away": "Kazma", "date": "2026-12-18" }
+	
     ]
   },
-/*
+
 "NBA": {
     "id": "nba",
     "logo": "usa/nba.png",
@@ -2280,6 +2318,81 @@ const leaguesData = {
    ]
   },
 */
+
+"Indonesia Super League": {
+    "id": "indonesia-super-league",
+    "logo": "indonesia/superleague.png",
+    "isBasketball": false,
+    "season": "2025-26",
+    "teams": [
+      { "rank": 1, "team": "Persib", "MP": 34, "MW": 24, "MD": 7, "ML": 3, "GF": 59, "GA": 22, "logo": "indonesia/persib.png" },
+      { "rank": 2, "team": "Borneo", "MP": 34, "MW": 25, "MD": 4, "ML": 5, "GF": 74, "GA": 31, "logo": "indonesia/borneo.png" },
+      { "rank": 3, "team": "Persija", "MP": 34, "MW": 22, "MD": 5, "ML": 7, "GF": 65, "GA": 29, "logo": "indonesia/persija.png" },
+      { "rank": 4, "team": "Persebaya", "MP": 34, "MW": 16, "MD": 10, "ML": 8, "GF": 61, "GA": 35, "logo": "indonesia/persebaya.png" },
+      { "rank": 5, "team": "Bhayangkara", "MP": 34, "MW": 16, "MD": 5, "ML": 13, "GF": 53, "GA": 45, "logo": "indonesia/bhayangkara.png" },
+      { "rank": 6, "team": "Java United", "MP": 34, "MW": 15, "MD": 8, "ML": 11, "GF": 68, "GA": 53, "logo": "indonesia/javautd.png" },
+      { "rank": 7, "team": "Dewa United", "MP": 34, "MW": 16, "MD": 5, "ML": 13, "GF": 44, "GA": 37, "logo": "indonesia/dewaunited.png" },
+      { "rank": 8, "team": "Bali United", "MP": 34, "MW": 14, "MD": 9, "ML": 11, "GF": 57, "GA": 48, "logo": "indonesia/baliunited.png" },
+      { "rank": 9, "team": "Arema", "MP": 34, "MW": 13, "MD": 9, "ML": 12, "GF": 53, "GA": 47, "logo": "indonesia/arema.png" },
+      { "rank": 10, "team": "Persita", "MP": 34, "MW": 13, "MD": 6, "ML": 15, "GF": 38, "GA": 37, "logo": "indonesia/persita.png" },
+      { "rank": 11, "team": "PSIM", "MP": 34, "MW": 11, "MD": 12, "ML": 11, "GF": 43, "GA": 44, "logo": "indonesia/psim.png" },
+      { "rank": 12, "team": "Persik", "MP": 34, "MW": 11, "MD": 6, "ML": 17, "GF": 42, "GA": 61, "logo": "indonesia/persik.png" },
+      { "rank": 13, "team": "Persijap", "MP": 34, "MW": 9, "MD": 9, "ML": 16, "GF": 31, "GA": 45, "logo": "indonesia/persijap.png" },
+      { "rank": 14, "team": "Madura United", "MP": 34, "MW": 9, "MD": 8, "ML": 17, "GF": 37, "GA": 54, "logo": "indonesia/maduraunited.png" },
+      { "rank": 15, "team": "PSM", "MP": 34, "MW": 8, "MD": 10, "ML": 16, "GF": 39, "GA": 49, "logo": "indonesia/psm.png" },
+      { "rank": 16, "team": "Persis", "MP": 34, "MW": 8, "MD": 10, "ML": 16, "GF": 39, "GA": 59, "logo": "indonesia/persis.png" },
+      { "rank": 17, "team": "Semen Padang", "MP": 34, "MW": 5, "MD": 5, "ML": 24, "GF": 22, "GA": 65, "logo": "indonesia/semenpadang.png" },
+      { "rank": 18, "team": "PSBS Biak", "MP": 34, "MW": 4, "MD": 6, "ML": 24, "GF": 31, "GA": 95, "logo": "indonesia/psbsbiak.png" }
+    ],
+    "fixtures": [
+      { "home": "Bhayangkara", "away": "Borneo", "date": "2026-12-20" },
+      { "home": "Isenmulang", "away": "PSM", "date": "2026-12-21" },
+      { "home": "Dewa United", "away": "Bali United", "date": "2026-12-22" },
+      { "home": "Java United", "away": "PSS", "date": "2026-12-22" },
+      { "home": "PSIM", "away": "Garudayaksa", "date": "2026-12-22" },
+      { "home": "Persijap", "away": "Persija", "date": "2026-12-22" },
+      { "home": "Persebaya", "away": "Persik", "date": "2026-12-22" },
+      { "home": "Madura United", "away": "Persita", "date": "2026-12-23" },
+      { "home": "Persib", "away": "Bhayangkara", "date": "2026-12-23" },
+      { "home": "Borneo", "away": "Arema", "date": "2026-12-24" },
+      { "home": "Java United", "away": "Dewa United", "date": "2026-12-26" },
+      { "home": "Bali United", "away": "Persebaya", "date": "2026-12-26" },
+      { "home": "Garudayaksa", "away": "Isenmulang", "date": "2026-12-26" },
+      { "home": "PSS", "away": "Persija", "date": "2026-12-26" },
+      { "home": "Persijap", "away": "PSM", "date": "2026-12-26" },
+      { "home": "Bhayangkara", "away": "Persik", "date": "2026-12-27" },
+      { "home": "Persib", "away": "PSIM", "date": "2026-12-27" },
+      { "home": "Arema", "away": "Persita", "date": "2026-12-28" },
+      { "home": "Borneo", "away": "Madura United", "date": "2026-12-28" },
+      { "home": "Persib", "away": "Borneo", "date": "2027-01-14" },
+      { "home": "Persita", "away": "PSS", "date": "2027-01-15" },
+      { "home": "Isenmulang", "away": "Persijap", "date": "2027-01-15" },
+      { "home": "Persik", "away": "Bali United", "date": "2027-01-16" },
+      { "home": "Persija", "away": "PSIM", "date": "2027-01-16" },
+      { "home": "Persebaya", "away": "Arema", "date": "2027-01-17" },
+      { "home": "Bhayangkara", "away": "Java United", "date": "2027-01-17" },
+      { "home": "Madura United", "away": "Garudayaksa", "date": "2027-01-17" },
+      { "home": "Dewa United", "away": "Persib", "date": "2027-01-18" },
+      { "home": "PSM", "away": "Borneo", "date": "2027-01-18" },
+      { "home": "Java United", "away": "Persija", "date": "2027-01-22" },
+      { "home": "Garudayaksa", "away": "Bhayangkara", "date": "2027-01-22" },
+      { "home": "Isenmulang", "away": "Bali United", "date": "2027-01-23" },
+      { "home": "Persib", "away": "Madura United", "date": "2027-01-23" },
+      { "home": "Borneo", "away": "Persijap", "date": "2027-01-23" },
+      { "home": "PSM", "away": "PSS", "date": "2027-01-24" },
+      { "home": "PSIM", "away": "Persebaya", "date": "2027-01-24" },
+      { "home": "Persik", "away": "Arema", "date": "2027-01-24" },
+      { "home": "Isenmulang", "away": "Persib", "date": "2027-01-30" },
+      { "home": "Persijap", "away": "Persik", "date": "2027-01-30" },
+      { "home": "Persija", "away": "Borneo", "date": "2027-01-30" },
+      { "home": "Bhayangkara", "away": "Persita", "date": "2027-01-31" },
+      { "home": "Dewa United", "away": "Garudayaksa", "date": "2027-01-31" },
+      { "home": "Bali United", "away": "Java United", "date": "2027-02-01" },
+      { "home": "PSS", "away": "PSIM", "date": "2027-02-01" },
+      { "home": "Madura United", "away": "Persebaya", "date": "2027-02-01" },
+      { "home": "Arema", "away": "PSM", "date": "2027-02-02" }
+    ]
+  },
 };
 // ============================================================
 //  NORMALIZE ALL DATA ON LOAD
