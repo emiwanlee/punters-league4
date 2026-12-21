@@ -253,7 +253,7 @@
     // ============================================================
     //  RENDER TEAM PAGE
     // ============================================================
-
+/*
     function renderTeamPage(teamName) {
         const container = document.getElementById('teamContent');
         if (!container) return;
@@ -272,7 +272,7 @@
             `;
             return;
         }
-
+*/
         const { team, leagueName, league } = result;
         
         // Calculate stats from matchesData
