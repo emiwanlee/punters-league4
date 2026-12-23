@@ -1127,7 +1127,6 @@ const leaguesData = {
       { "rank": 24, "team": "Doncaster", "MP": 46, "MW": 8, "MD": 12, "ML": 26, "GF": 38, "GA": 73, "logo": "england/doncaster.png" }
     ],
     "fixtures": [
-      { "home": "Mansfield Town", "away": "Leyton Orient", "date": "2026-12-22" },
       { "home": "Notts County", "away": "Cambridge United", "date": "2026-12-26" },
       { "home": "Doncaster", "away": "Wigan Athletic", "date": "2026-12-26" },
       { "home": "Oxford Utd", "away": "Plymouth", "date": "2026-12-26" },
@@ -2562,11 +2561,6 @@ const leaguesData = {
       { "rank": 18, "team": "PSBS Biak", "MP": 34, "MW": 4, "MD": 6, "ML": 24, "GF": 31, "GA": 95, "logo": "indonesia/psbsbiak.png" }
     ],
     "fixtures": [
-      { "home": "Dewa United", "away": "Bali United", "date": "2026-12-22" },
-      { "home": "Java United", "away": "PSS", "date": "2026-12-22" },
-      { "home": "PSIM", "away": "Garudayaksa", "date": "2026-12-22" },
-      { "home": "Persijap", "away": "Persija", "date": "2026-12-22" },
-      { "home": "Persebaya", "away": "Persik", "date": "2026-12-22" },
       { "home": "Madura United", "away": "Persita", "date": "2026-12-23" },
       { "home": "Persib", "away": "Bhayangkara", "date": "2026-12-23" },
       { "home": "Borneo", "away": "Arema", "date": "2026-12-24" },
@@ -2606,6 +2600,56 @@ const leaguesData = {
       { "home": "PSS", "away": "PSIM", "date": "2027-02-01" },
       { "home": "Madura United", "away": "Persebaya", "date": "2027-02-01" },
       { "home": "Arema", "away": "PSM", "date": "2027-02-02" }
+    ]
+  },
+  "Azerbaijan First League": {
+    "id": "azerbaijan-first-league",
+    "logo": "azerbaijan/firstleague.png",
+    "isBasketball": false,
+    "season": "2025-26",
+    "teams": [
+      { "rank": 1, "team": "Sahdag Qusar", "MP": 11, "MW": 8, "MD": 1, "ML": 2, "GF": 20, "GA": 4, "logo": "azerbaijan/sahdagqusar.png" },
+      { "rank": 2, "team": "Karvan", "MP": 11, "MW": 8, "MD": 1, "ML": 2, "GF": 24, "GA": 10, "logo": "azerbaijan/karvan.png" },
+      { "rank": 3, "team": "Gancabasar", "MP": 11, "MW": 6, "MD": 4, "ML": 1, "GF": 20, "GA": 6, "logo": "azerbaijan/gancabasar.png" },
+      { "rank": 4, "team": "Sabail", "MP": 11, "MW": 6, "MD": 4, "ML": 1, "GF": 24, "GA": 11, "logo": "azerbaijan/sabail.png" },
+      { "rank": 5, "team": "MOIK Baku", "MP": 11, "MW": 4, "MD": 4, "ML": 3, "GF": 13, "GA": 9, "logo": "azerbaijan/moikbaku.png" },
+      { "rank": 6, "team": "Shimal", "MP": 11, "MW": 4, "MD": 2, "ML": 5, "GF": 22, "GA": 23, "logo": "azerbaijan/shimal.png" },
+      { "rank": 7, "team": "Khankendi", "MP": 11, "MW": 3, "MD": 3, "ML": 5, "GF": 9, "GA": 11, "logo": "azerbaijan/khankendi.png" },
+      { "rank": 8, "team": "Mingachevir", "MP": 11, "MW": 2, "MD": 2, "ML": 7, "GF": 9, "GA": 25, "logo": "azerbaijan/mingachevir.png" },
+      { "rank": 9, "team": "Zaqatala", "MP": 11, "MW": 1, "MD": 2, "ML": 8, "GF": 9, "GA": 33, "logo": "azerbaijan/zaqatala.png" },
+      { "rank": 10, "team": "Baku Sporting", "MP": 11, "MW": 1, "MD": 1, "ML": 9, "GF": 5, "GA": 23, "logo": "azerbaijan/bakusporting.png" }
+    ],
+    "fixtures": [
+      { "home": "Mingachevir", "away": "MOIK Baku", "date": "2026-12-23" },
+      { "home": "Baku Sporting", "away": "Gancabasar", "date": "2026-12-24" },
+      { "home": "Karvan", "away": "Sabail", "date": "2026-12-24" },
+      { "home": "Zaqatala", "away": "Sahdag Qusar", "date": "2026-12-25" },
+      { "home": "Khankendi", "away": "Shimal", "date": "2026-12-26" },
+      { "home": "Gancabasar", "away": "Karvan", "date": "2027-02-03" },
+      { "home": "MOIK Baku", "away": "Baku Sporting", "date": "2027-02-03" },
+      { "home": "Sabail", "away": "Zaqatala", "date": "2027-02-03" },
+      { "home": "Sahdag Qusar", "away": "Khankendi", "date": "2027-02-03" },
+      { "home": "Shimal", "away": "Mingachevir", "date": "2027-02-03" },
+      { "home": "Baku Sporting", "away": "Shimal", "date": "2027-02-10" },
+      { "home": "Karvan", "away": "MOIK Baku", "date": "2027-02-10" },
+      { "home": "Mingachevir", "away": "Khankendi", "date": "2027-02-10" },
+      { "home": "Sabail", "away": "Sahdag Qusar", "date": "2027-02-10" },
+      { "home": "Zaqatala", "away": "Gancabasar", "date": "2027-02-10" },
+      { "home": "Gancabasar", "away": "Sabail", "date": "2027-02-17" },
+      { "home": "Khankendi", "away": "Baku Sporting", "date": "2027-02-17" },
+      { "home": "MOIK Baku", "away": "Zaqatala", "date": "2027-02-17" },
+      { "home": "Sahdag Qusar", "away": "Mingachevir", "date": "2027-02-17" },
+      { "home": "Shimal", "away": "Karvan", "date": "2027-02-17" },
+      { "home": "Baku Sporting", "away": "Mingachevir", "date": "2027-02-24" },
+      { "home": "Gancabasar", "away": "Sahdag Qusar", "date": "2027-02-24" },
+      { "home": "Karvan", "away": "Khankendi", "date": "2027-02-24" },
+      { "home": "Sabail", "away": "MOIK Baku", "date": "2027-02-24" },
+      { "home": "Zaqatala", "away": "Shimal", "date": "2027-02-24" },
+      { "home": "Khankendi", "away": "Zaqatala", "date": "2027-03-03" },
+      { "home": "Mingachevir", "away": "Karvan", "date": "2027-03-03" },
+      { "home": "MOIK Baku", "away": "Gancabasar", "date": "2027-03-03" },
+      { "home": "Sahdag Qusar", "away": "Baku Sporting", "date": "2027-03-03" },
+      { "home": "Shimal", "away": "Sabail", "date": "2027-03-03" }
     ]
   },
 };
