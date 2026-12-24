@@ -1458,7 +1458,6 @@ const leaguesData = {
       { "rank": 14, "team": "Asteras Tripolis", "MP": 26, "MW": 3, "MD": 8, "ML": 15, "GF": 22, "GA": 41, "logo": "greece/asterastripolis.png" }
     ],
     "fixtures": [
-      { "home": "Olympiacos", "away": "AEK", "date": "2026-12-23" },
       { "home": "Levadiakos", "away": "OFI", "date": "2027-01-09" },
       { "home": "AEK", "away": "Atromitos", "date": "2027-01-09" },
       { "home": "Kalamata", "away": "Olympiacos", "date": "2027-01-09" },
@@ -2561,8 +2560,6 @@ const leaguesData = {
       { "rank": 18, "team": "PSBS Biak", "MP": 34, "MW": 4, "MD": 6, "ML": 24, "GF": 31, "GA": 95, "logo": "indonesia/psbsbiak.png" }
     ],
     "fixtures": [
-      { "home": "Madura United", "away": "Persita", "date": "2026-12-23" },
-      { "home": "Persib", "away": "Bhayangkara", "date": "2026-12-23" },
       { "home": "Borneo", "away": "Arema", "date": "2026-12-24" },
       { "home": "Java United", "away": "Dewa United", "date": "2026-12-26" },
       { "home": "Bali United", "away": "Persebaya", "date": "2026-12-26" },
@@ -2620,7 +2617,6 @@ const leaguesData = {
       { "rank": 10, "team": "Baku Sporting", "MP": 11, "MW": 1, "MD": 1, "ML": 9, "GF": 5, "GA": 23, "logo": "azerbaijan/bakusporting.png" }
     ],
     "fixtures": [
-      { "home": "Mingachevir", "away": "MOIK Baku", "date": "2026-12-23" },
       { "home": "Baku Sporting", "away": "Gancabasar", "date": "2026-12-24" },
       { "home": "Karvan", "away": "Sabail", "date": "2026-12-24" },
       { "home": "Zaqatala", "away": "Sahdag Qusar", "date": "2026-12-25" },
