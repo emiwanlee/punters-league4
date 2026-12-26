@@ -2560,7 +2560,6 @@ const leaguesData = {
       { "rank": 18, "team": "PSBS Biak", "MP": 34, "MW": 4, "MD": 6, "ML": 24, "GF": 31, "GA": 95, "logo": "indonesia/psbsbiak.png" }
     ],
     "fixtures": [
-      { "home": "Borneo", "away": "Arema", "date": "2026-12-24" },
       { "home": "Java United", "away": "Dewa United", "date": "2026-12-26" },
       { "home": "Bali United", "away": "Persebaya", "date": "2026-12-26" },
       { "home": "Garudayaksa", "away": "Isenmulang", "date": "2026-12-26" },
@@ -2617,9 +2616,6 @@ const leaguesData = {
       { "rank": 10, "team": "Baku Sporting", "MP": 11, "MW": 1, "MD": 1, "ML": 9, "GF": 5, "GA": 23, "logo": "azerbaijan/bakusporting.png" }
     ],
     "fixtures": [
-      { "home": "Baku Sporting", "away": "Gancabasar", "date": "2026-12-24" },
-      { "home": "Karvan", "away": "Sabail", "date": "2026-12-24" },
-      { "home": "Zaqatala", "away": "Sahdag Qusar", "date": "2026-12-25" },
       { "home": "Khankendi", "away": "Shimal", "date": "2026-12-26" },
       { "home": "Gancabasar", "away": "Karvan", "date": "2027-02-03" },
       { "home": "MOIK Baku", "away": "Baku Sporting", "date": "2027-02-03" },
